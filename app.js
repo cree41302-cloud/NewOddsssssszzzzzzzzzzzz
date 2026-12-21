@@ -63,6 +63,7 @@ function populateBookmakerDropdown(props) {
 }
 
 function renderProps() {
+  if (sportFilter.value !== 'all' && p.sport !== sportFilter.value) return false;
   const q = searchInput.value.trim().toLowerCase();
   const book = bookmakerFilter.value;
   const side = sideFilter.value;
@@ -137,7 +138,9 @@ async function loadProps() {
   populateBookmakerDropdown(allProps);
   renderProps();
 }
-
+[searchInput, sportFilter, bookmakerFilter, sideFilter, minL5Filter].forEach((el) =>
+  el.addEventListener('input', renderProps)
+);
 [searchInput, bookmakerFilter, sideFilter, minL5Filter].forEach((el) =>
   el.addEventListener('input', renderProps)
 );

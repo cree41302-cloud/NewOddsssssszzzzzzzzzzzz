@@ -1,1 +1,25 @@
-
+{
+  "status": "live",
+  "lastUpdated": null,
+  "leagues": [
+    "NBA",
+    "NFL"
+  ],
+  "lastRunStats": {
+    "mode": "ultra_saver",
+    "creditsUsed": 0,
+    "maxCreditsCap": 5,
+    "breakdown": {},
+    "booksQueried": [],
+    "cacheHits": [],
+    "knownFixtureCount": 0,
+    "cachedTeamCount": 0
+  },
+  "account": null,
+  "games": [],
+  "historical": [],
+  "props": [],
+  "warnings": [
+    "Starter placeholder loaded. Run Actions -> Update Edgeboard (Free Tier) to pull live OddsPapi data."
+  ]
+}

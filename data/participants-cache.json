@@ -1,0 +1,382 @@
+{
+  "3409": {
+    "name": "Chicago Bulls",
+    "shortName": "Chicago",
+    "abbr": "CHI"
+  },
+  "3410": {
+    "name": "Milwaukee Bucks",
+    "shortName": "Milwaukee",
+    "abbr": "MIL"
+  },
+  "3411": {
+    "name": "Dallas Mavericks",
+    "shortName": "Dallas",
+    "abbr": "DAL"
+  },
+  "3412": {
+    "name": "Houston Rockets",
+    "shortName": "Houston",
+    "abbr": "HOU"
+  },
+  "3413": {
+    "name": "Sacramento Kings",
+    "shortName": "Sacramento",
+    "abbr": "SAC"
+  },
+  "3414": {
+    "name": "Portland Trail Blazers",
+    "shortName": "Portland",
+    "abbr": "POR"
+  },
+  "3415": {
+    "name": "Memphis Grizzlies",
+    "shortName": "Memphis",
+    "abbr": "MEM"
+  },
+  "3416": {
+    "name": "Phoenix Suns",
+    "shortName": "Phoenix",
+    "abbr": "PHX"
+  },
+  "3417": {
+    "name": "Denver Nuggets",
+    "shortName": "Denver",
+    "abbr": "DEN"
+  },
+  "3418": {
+    "name": "Oklahoma City Thunder",
+    "shortName": "Oklahoma City",
+    "abbr": "OKC"
+  },
+  "3419": {
+    "name": "Indiana Pacers",
+    "shortName": "Indiana",
+    "abbr": "IND"
+  },
+  "3420": {
+    "name": "Philadelphia 76ers",
+    "shortName": "Philadelphia",
+    "abbr": "PHI"
+  },
+  "3421": {
+    "name": "New York Knicks",
+    "shortName": "New York",
+    "abbr": "NYK"
+  },
+  "3422": {
+    "name": "Boston Celtics",
+    "shortName": "Boston",
+    "abbr": "BOS"
+  },
+  "3423": {
+    "name": "Atlanta Hawks",
+    "shortName": "Atlanta",
+    "abbr": "ATL"
+  },
+  "3424": {
+    "name": "Detroit Pistons",
+    "shortName": "Detroit",
+    "abbr": "DET"
+  },
+  "3425": {
+    "name": "LA Clippers",
+    "shortName": "LA Clippers",
+    "abbr": "LAC"
+  },
+  "3426": {
+    "name": "Minnesota Timberwolves",
+    "shortName": "Minnesota",
+    "abbr": "MIN"
+  },
+  "3427": {
+    "name": "Los Angeles Lakers",
+    "shortName": "LA Lakers",
+    "abbr": "LAL"
+  },
+  "3428": {
+    "name": "Golden State Warriors",
+    "shortName": "Golden State",
+    "abbr": "GSW"
+  },
+  "3429": {
+    "name": "San Antonio Spurs",
+    "shortName": "San Antonio",
+    "abbr": "SAS"
+  },
+  "3430": {
+    "name": "Charlotte Hornets",
+    "shortName": "Charlotte",
+    "abbr": "CHA"
+  },
+  "3431": {
+    "name": "Washington Wizards",
+    "shortName": "Washington",
+    "abbr": "WAS"
+  },
+  "3432": {
+    "name": "Cleveland Cavaliers",
+    "shortName": "Cleveland",
+    "abbr": "CLE"
+  },
+  "3433": {
+    "name": "Toronto Raptors",
+    "shortName": "Toronto",
+    "abbr": "TOR"
+  },
+  "3434": {
+    "name": "Utah Jazz",
+    "shortName": "Utah",
+    "abbr": "UTA"
+  },
+  "3435": {
+    "name": "Miami Heat",
+    "shortName": "Miami",
+    "abbr": "MIA"
+  },
+  "3436": {
+    "name": "Brooklyn Nets",
+    "shortName": "Brooklyn",
+    "abbr": "BKN"
+  },
+  "3437": {
+    "name": "Orlando Magic",
+    "shortName": "Orlando",
+    "abbr": "ORL"
+  },
+  "4287": {
+    "name": "Miami Dolphins",
+    "shortName": "Miami",
+    "abbr": "MIA"
+  },
+  "4324": {
+    "name": "Houston Texans",
+    "shortName": "Houston",
+    "abbr": "HOU"
+  },
+  "4345": {
+    "name": "Pittsburgh Steelers",
+    "shortName": "Pittsburgh",
+    "abbr": "PIT"
+  },
+  "4376": {
+    "name": "Buffalo Bills",
+    "shortName": "Buffalo",
+    "abbr": "BUF"
+  },
+  "4386": {
+    "name": "Jacksonville Jaguars",
+    "shortName": "Jacksonville",
+    "abbr": "JAX"
+  },
+  "4387": {
+    "name": "Los Angeles Rams",
+    "shortName": "LA Rams",
+    "abbr": "LA"
+  },
+  "4388": {
+    "name": "Tampa Bay Buccaneers",
+    "shortName": "Tampa Bay",
+    "abbr": "TB"
+  },
+  "4389": {
+    "name": "San Francisco 49ers",
+    "shortName": "San Francisco",
+    "abbr": "SF"
+  },
+  "4390": {
+    "name": "Las Vegas Raiders",
+    "shortName": "Las Vegas",
+    "abbr": "LV"
+  },
+  "4391": {
+    "name": "Chicago Bears",
+    "shortName": "Chicago",
+    "abbr": "CHI"
+  },
+  "4392": {
+    "name": "Dallas Cowboys",
+    "shortName": "Dallas",
+    "abbr": "DAL"
+  },
+  "4393": {
+    "name": "Atlanta Falcons",
+    "shortName": "Atlanta",
+    "abbr": "ATL"
+  },
+  "4412": {
+    "name": "Arizona Cardinals",
+    "shortName": "Arizona",
+    "abbr": "ARI"
+  },
+  "4413": {
+    "name": "Baltimore Ravens",
+    "shortName": "Baltimore",
+    "abbr": "BAL"
+  },
+  "4415": {
+    "name": "Carolina Panthers",
+    "shortName": "Carolina",
+    "abbr": "CAR"
+  },
+  "4416": {
+    "name": "Cincinnati Bengals",
+    "shortName": "Cincinnati",
+    "abbr": "CIN"
+  },
+  "4417": {
+    "name": "Cleveland Browns",
+    "shortName": "Cleveland",
+    "abbr": "CLE"
+  },
+  "4418": {
+    "name": "Denver Broncos",
+    "shortName": "Denver",
+    "abbr": "DEN"
+  },
+  "4419": {
+    "name": "Detroit Lions",
+    "shortName": "Detroit",
+    "abbr": "DET"
+  },
+  "4420": {
+    "name": "Green Bay Packers",
+    "shortName": "Green Bay",
+    "abbr": "GB"
+  },
+  "4421": {
+    "name": "Indianapolis Colts",
+    "shortName": "Indianapolis",
+    "abbr": "IND"
+  },
+  "4422": {
+    "name": "Kansas City Chiefs",
+    "shortName": "Kansas City",
+    "abbr": "KC"
+  },
+  "4423": {
+    "name": "Minnesota Vikings",
+    "shortName": "Minnesota",
+    "abbr": "MIN"
+  },
+  "4424": {
+    "name": "New England Patriots",
+    "shortName": "New England",
+    "abbr": "NE"
+  },
+  "4425": {
+    "name": "New Orleans Saints",
+    "shortName": "New Orleans",
+    "abbr": "NO"
+  },
+  "4426": {
+    "name": "New York Giants",
+    "shortName": "NY Giants",
+    "abbr": "NYG"
+  },
+  "4427": {
+    "name": "New York Jets",
+    "shortName": "NY Jets",
+    "abbr": "NYJ"
+  },
+  "4428": {
+    "name": "Philadelphia Eagles",
+    "shortName": "Philadelphia",
+    "abbr": "PHI"
+  },
+  "4429": {
+    "name": "Los Angeles Chargers",
+    "shortName": "LA Chargers",
+    "abbr": "LAC"
+  },
+  "4430": {
+    "name": "Seattle Seahawks",
+    "shortName": "Seattle",
+    "abbr": "SEA"
+  },
+  "4432": {
+    "name": "Washington Commanders",
+    "shortName": "Washington",
+    "abbr": "WAS"
+  },
+  "5539": {
+    "name": "New Orleans Pelicans",
+    "shortName": "New Orleans",
+    "abbr": "NOP"
+  },
+  "367364": {
+    "name": "Tennessee Titans",
+    "shortName": "Tennessee",
+    "abbr": "TEN"
+  },
+  "892365": {
+    "name": "Winner of EC",
+    "shortName": "Winner of EC",
+    "abbr": "WIN"
+  },
+  "892367": {
+    "name": "Winner of E1/E8",
+    "shortName": "Winner of E1/E8",
+    "abbr": "W/E"
+  },
+  "892369": {
+    "name": "Winner of E4/E5",
+    "shortName": "Winner of E4/E5",
+    "abbr": "W/E"
+  },
+  "892371": {
+    "name": "Winner of E3/E6",
+    "shortName": "Winner of E3/E6",
+    "abbr": "W/E"
+  },
+  "892373": {
+    "name": "Winner of E2/E7",
+    "shortName": "Winner of E2/E7",
+    "abbr": "W/E"
+  },
+  "892375": {
+    "name": "Winner of W1/W8",
+    "shortName": "Winner of W1/W8",
+    "abbr": "W/W"
+  },
+  "892377": {
+    "name": "Winner of W4/W5",
+    "shortName": "Winner of W4/W5",
+    "abbr": "W/W"
+  },
+  "892379": {
+    "name": "Winner of W3/W6",
+    "shortName": "Winner of W3/W6",
+    "abbr": "W/W"
+  },
+  "892381": {
+    "name": "Winner of W2/W7",
+    "shortName": "Winner of W2/W7",
+    "abbr": "W/W"
+  },
+  "892383": {
+    "name": "Winner of EC SF1",
+    "shortName": "Winner of EC SF1",
+    "abbr": "WIN"
+  },
+  "892387": {
+    "name": "Winner of Wc SF1",
+    "shortName": "Winner of Wc SF1",
+    "abbr": "WIN"
+  },
+  "892389": {
+    "name": "Winner of Wc SF2",
+    "shortName": "Winner of Wc SF2",
+    "abbr": "WIN"
+  },
+  "892391": {
+    "name": "Winner of Wc",
+    "shortName": "Winner of Wc",
+    "abbr": "WIN"
+  },
+  "979531": {
+    "name": "Lower-Seeded NFC Team",
+    "shortName": null,
+    "abbr": null
+  }
+}

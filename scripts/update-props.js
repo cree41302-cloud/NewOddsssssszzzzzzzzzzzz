@@ -96,19 +96,22 @@ async function loadGameLogs() {
 }
 
 async function fetchFixturesForSport(sportId) {
-  const url = `${ODDSPAPI_BASE}/fixtures?sportId=${sportId}&hasOdds=true&apiKey=${encodeURIComponent(API_KEY)}`;
+  const now = new Date();
+  const weekOut = new Date(now.getTime() + 7 * 24 * 60 * 60 * 1000);
+  const from = now.toISOString().split('T')[0];
+  const to = weekOut.toISOString().split('T')[0];
+
+  const url =
+    `${ODDSPAPI_BASE}/fixtures?sportId=${sportId}` +
+    `&from=${from}&to=${to}` +
+    `&statusId=0&hasOdds=true` +
+    `&apiKey=${encodeURIComponent(API_KEY)}`;
+
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Fixtures HTTP ${res.status} for sportId ${sportId}`);
   const data = await res.json();
   const list = Array.isArray(data) ? data : data?.data || [];
   return list.slice(0, MAX_FIXTURES_PER_SPORT);
-}
-
-async function fetchFixtureOdds(fixtureId) {
-  const url = `${ODDSPAPI_BASE}/odds?fixtureId=${encodeURIComponent(fixtureId)}&bookmakers=${encodeURIComponent(BOOKMAKERS)}&apiKey=${encodeURIComponent(API_KEY)}`;
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Odds HTTP ${res.status} for fixture ${fixtureId}`);
-  return res.json();
 }
 
 async function main() {

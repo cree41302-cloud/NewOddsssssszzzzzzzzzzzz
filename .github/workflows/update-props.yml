@@ -1,0 +1,5 @@
+- name: Fetch OddsPapi props
+  env:
+    ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+    ODDSPAPI_FIXTURE_IDS: ${{ secrets.ODDSPAPI_FIXTURE_IDS }}
+  run: node scripts/update-props.js

@@ -1,4 +1,4 @@
-const DATA_URL = './data/props.json';
+const sportFilter = document.getElementById('sport-filter');
 
 let allProps = [];
 

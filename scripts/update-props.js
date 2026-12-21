@@ -103,3 +103,4 @@ function calculateHitRates(gameLogs, line, side = 'over', currentOpponentID = nu
 async function loadGameLogs() {
   try {
     const raw = await fs.readFile(path.join(process.cwd(), 'data', 'game-logs.json
+https://api.oddspapi.io/v4/fixtures?sportId=11&hasOdds=true&apiKey=917f921c-b93a-48ee-b603-7cd5e32ea447

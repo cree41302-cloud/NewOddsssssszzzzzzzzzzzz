@@ -1,0 +1,91 @@
+name: Update Edgeboard (Free Tier)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (ultra_saver = ~2 req/run, history_only = 0 req)'
+        required: false
+        type: choice
+        default: ultra_saver
+        options:
+          - ultra_saver
+          - history_only
+          - full_board
+      leagues:
+        description: 'Comma-separated leagues (up to 5: NBA,NFL,MLB,NHL — same credit cost!)'
+        required: false
+        default: 'NBA,NFL'
+      max_books:
+        description: 'Books in ultra_saver (1 = 1 req/run, 2 = 2 req/run w/ +EV & Arb)'
+        required: false
+        default: '2'
+      books:
+        description: 'auto, or comma-separated slugs (e.g. pinnacle,fanduel)'
+        required: false
+        default: 'auto'
+      max_credits_per_run:
+        description: 'Hard safety cap on requests spent per run'
+        required: false
+        default: '5'
+      max_settled_history:
+        description: 'Settled games per league for FREE historical CLV (0 req)'
+        required: false
+        default: '3'
+      include_scores:
+        description: 'Fetch final scores for history (+1 req per uncached game)'
+        required: false
+        type: boolean
+        default: false
+      seed_history:
+        description: 'One-time backfill of settled fixture IDs (+1 req per league)'
+        required: false
+        type: boolean
+        default: false
+      refresh_markets:
+        description: 'Force refresh /v4/markets cache (+1 req; otherwise 90d cache)'
+        required: false
+        type: boolean
+        default: false
+      max_upcoming_games:
+        description: 'Used ONLY in full_board mode (1 req per game)'
+        required: false
+        default: '3'
+
+permissions:
+  contents: write
+
+jobs:
+  update-edgeboard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Fetch OddsPapi Ultra-Saver Snapshot
+        env:
+          ODDSPAPI_API_KEY: ${{ secrets.ODDSPAPI_API_KEY }}
+          UPDATE_MODE: ${{ inputs.mode || 'ultra_saver' }}
+          ODDSPAPI_LEAGUES: ${{ inputs.leagues || 'NBA,NFL' }}
+          MAX_BOOKS: ${{ inputs.max_books || '2' }}
+          ODDSPAPI_BOOKS: ${{ inputs.books || 'auto' }}
+          MAX_CREDITS_PER_RUN: ${{ inputs.max_credits_per_run || '5' }}
+          MAX_SETTLED_HISTORY: ${{ inputs.max_settled_history || '3' }}
+          INCLUDE_SCORES: ${{ inputs.include_scores || false }}
+          SEED_HISTORY: ${{ inputs.seed_history || false }}
+          REFRESH_MARKETS: ${{ inputs.refresh_markets || false }}
+          MAX_UPCOMING_GAMES: ${{ inputs.max_upcoming_games || '3' }}
+        run: node scripts/update-free-tier.js
+      - name: Commit updated data snapshot and caches
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --quiet && git diff --staged --quiet; then
+            echo "No changes in data/"
+          else
+            git commit -m "Update OddsPapi ultra-saver snapshot"
+            git pull --rebase
+            git push
+          fi

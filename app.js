@@ -109,7 +109,14 @@ function renderProps() {
     .join('');
 }
 
-async function loadProps() {
+async function loadProps(} else {
+      allProps = DEMO_PROPS;
+      statusBadge.textContent = payload.status === 'error' ? 'API ERROR' : 'NO LIVE PROPS';
+      statusBadge.className = 'status-badge status-demo';
+      lastUpdatedEl.textContent =
+        payload.error ||
+        `Status: ${payload.status} (0 active player props returned) · ${new Date(payload.lastUpdated).toLocaleString()}`;
+    }) {
   try {
     const res = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);

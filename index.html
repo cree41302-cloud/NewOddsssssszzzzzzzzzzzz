@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f19" />
+  <title>Edgeboard — OddsPapi Free-Tier Analytics</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">E</div>
+      <div>
+        <h1>Edgeboard</h1>
+        <p class="subtitle">OddsPapi Ultra-Saver · Whole-League Sync (~2 req/run) &amp; Free CLV</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <div class="odds-toggle" role="group" aria-label="Odds format">
+        <button type="button" class="toggle-btn active" data-format="american">US</button>
+        <button type="button" class="toggle-btn" data-format="decimal">DEC</button>
+        <button type="button" class="toggle-btn" data-format="fractional">FRAC</button>
+      </div>
+      <span id="status-badge" class="status-badge status-warn">Loading...</span>
+      <button id="refresh-btn" class="btn" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top KPI Strip -->
+    <section class="kpi-grid" aria-label="Snapshot summary">
+      <div class="kpi-card">
+        <span class="kpi-label">Monthly Quota</span>
+        <strong id="kpi-quota" class="kpi-value">—</strong>
+        <div class="progress-track"><div id="kpi-quota-bar" class="progress-fill" style="width:0%"></div></div>
+        <span id="kpi-quota-sub" class="kpi-sub">Resets 1st of month · 00:00 UTC</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Upcoming Games</span>
+        <strong id="kpi-games" class="kpi-value">0</strong>
+        <span id="kpi-books" class="kpi-sub">0 bookmakers enabled</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">+EV Opportunities</span>
+        <strong id="kpi-ev" class="kpi-value accent">0</strong>
+        <span id="kpi-sharp-sub" class="kpi-sub">vs. sharp reference</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Arbitrage Alerts</span>
+        <strong id="kpi-arb" class="kpi-value accent">0</strong>
+        <span class="kpi-sub">Cross-book hold &lt; 100%</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Free History Loaded</span>
+        <strong id="kpi-history" class="kpi-value">0</strong>
+        <span class="kpi-sub">Settled games (0 quota cost)</span>
+      </div>
+    </section>
+
+    <section id="diagnostic-banner" class="diagnostic hidden" role="status"></section>
+
+    <!-- Primary Tabs -->
+    <nav class="tabs" role="tablist" aria-label="Edgeboard views">
+      <button type="button" class="tab-btn active" data-tab="odds" role="tab" aria-selected="true">
+        Odds Comparison <span id="cnt-odds" class="tab-count">0</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="edge" role="tab" aria-selected="false">
+        +EV &amp; Arb <span id="cnt-edge" class="tab-count">0</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="history" role="tab" aria-selected="false">
+        Historical CLV <span id="cnt-history" class="tab-count">0</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="props" role="tab" aria-selected="false">
+        Player Props <span id="cnt-props" class="tab-count">0</span>
+      </button>
+      <button type="button" class="tab-btn" data-tab="account" role="tab" aria-selected="false">
+        Plan &amp; Books <span id="cnt-books" class="tab-count">0</span>
+      </button>
+    </nav>
+
+    <!-- Shared Filter Bar -->
+    <section id="filter-bar" class="filters" aria-label="Board filters">
+      <input id="search-input" type="search" placeholder="Search team, player, market, or bookmaker..." />
+      <select id="sport-filter" aria-label="Filter by league">
+        <option value="all">All Leagues</option>
+      </select>
+      <select id="market-filter" aria-label="Filter by market category">
+        <option value="all">All Markets</option>
+        <option value="moneyline">Moneyline</option>
+        <option value="spread">Spread / Handicap</option>
+        <option value="total">Totals (O/U)</option>
+        <option value="other">Other</option>
+      </select>
+      <select id="sharp-book-select" aria-label="Sharp reference bookmaker">
+        <option value="auto">Sharp Ref: Auto</option>
+      </select>
+      <label class="checkbox-pill" title="Hide entries where bookmakerIsActive is false">
+        <input id="active-only-toggle" type="checkbox" checked />
+        <span>Active books only</span>
+      </label>
+    </section>
+
+    <div class="meta-bar">
+      <span id="view-summary">—</span>
+      <span id="last-updated">Last updated: —</span>
+    </div>
+
+    <!-- TAB 1: Odds Comparison -->
+    <section id="panel-odds" class="panel" role="tabpanel">
+      <div id="odds-list" class="games-stack"></div>
+    </section>
+
+    <!-- TAB 2: +EV & Arb Scanner -->
+    <section id="panel-edge" class="panel hidden" role="tabpanel">
+      <div class="subcontrols">
+        <label class="inline-field">
+          <span>Min Edge %</span>
+          <input id="min-edge-input" type="number" step="0.5" value="0.5" min="-10" max="50" />
+        </label>
+        <label class="inline-field">
+          <span>Arb Stake ($)</span>
+          <input id="arb-stake-input" type="number" step="10" value="100" min="1" max="100000" />
+        </label>
+        <span class="methodology-note">
+          Methodology: Multiplicative de-vig vs. selected sharp reference book. Estimates are informational only and never guaranteed.
+        </span>
+      </div>
+
+      <h2 class="section-title">Arbitrage Opportunities</h2>
+      <div class="table-wrap mb-lg">
+        <table>
+          <thead>
+            <tr>
+              <th>Game</th>
+              <th>Market</th>
+              <th>Legs (Best Book &amp; Price)</th>
+              <th>Implied Sum</th>
+              <th>ROI %</th>
+              <th>Stake Split</th>
+            </tr>
+          </thead>
+          <tbody id="arb-tbody">
+            <tr><td colspan="6" class="empty">No arbitrage opportunities found in current snapshot.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 class="section-title">+EV Line Shopping</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Game</th>
+              <th>Market</th>
+              <th>Selection</th>
+              <th>Soft Book</th>
+              <th>Price</th>
+              <th>Fair (No-Vig)</th>
+              <th>Edge %</th>
+              <th>EV %</th>
+              <th>Limit</th>
+            </tr>
+          </thead>
+          <tbody id="ev-tbody">
+            <tr><td colspan="9" class="empty">No +EV edges match your current filter.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 3: Historical Odds / Closing Line Value -->
+    <section id="panel-history" class="panel hidden" role="tabpanel">
+      <div class="subcontrols">
+        <label class="inline-field">
+          <span>Settled Game</span>
+          <select id="history-fixture-select"></select>
+        </label>
+        <label class="inline-field">
+          <span>Outcome</span>
+          <select id="history-outcome-select"></select>
+        </label>
+        <span class="methodology-note">
+          Powered by <code>/v4/historical-odds</code> on settled fixtures (<code>statusId=2</code>) — uses 0 monthly quota.
+        </span>
+      </div>
+
+      <div id="history-score-bar" class="score-bar hidden"></div>
+
+      <div class="chart-card">
+        <div class="chart-header">
+          <div>
+            <h3 id="chart-title">Moneyline Price History</h3>
+            <p id="chart-subtitle" class="subtitle">Select a settled game above to view timestamped line moves.</p>
+          </div>
+          <div id="chart-legend" class="chart-legend"></div>
+        </div>
+        <div id="chart-container" class="chart-wrap">
+          <div class="empty">No settled historical odds loaded yet.</div>
+        </div>
+        <div id="chart-tooltip" class="chart-tooltip hidden"></div>
+      </div>
+
+      <h2 class="section-title">Opening vs. Closing Line Summary</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Bookmaker</th>
+              <th>Ticks</th>
+              <th>Open Price</th>
+              <th>Close (Scheduled Start)</th>
+              <th>Actual / Last Active</th>
+              <th>Line Move</th>
+              <th>Close Implied %</th>
+            </tr>
+          </thead>
+          <tbody id="history-tbody">
+            <tr><td colspan="7" class="empty">No historical summary available.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 4: Player Props (Conditional on Plan) -->
+    <section id="panel-props" class="panel hidden" role="tabpanel">
+      <div id="props-notice" class="info-box"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Player</th>
+              <th>Book</th>
+              <th>Market</th>
+              <th>Line</th>
+              <th>Price</th>
+              <th>L5</th>
+              <th>L10</th>
+              <th>L15</th>
+              <th>H2H</th>
+              <th>SZN</th>
+            </tr>
+          </thead>
+          <tbody id="props-tbody">
+            <tr><td colspan="10" class="empty">No player props available on this snapshot.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 5: Plan & Bookmakers Directory -->
+    <section id="panel-account" class="panel hidden" role="tabpanel">
+      <div id="account-details" class="account-grid"></div>
+      <h2 class="section-title">Bookmakers on Your Key</h2>
+      <div class="subcontrols">
+        <input id="book-search-input" type="search" placeholder="Search bookmaker slug..." class="text-input" />
+        <select id="book-cap-filter">
+          <option value="all">All Capabilities</option>
+          <option value="prematch">Pre-Match Only</option>
+          <option value="live">Has Live Odds</option>
+          <option value="props">Has Player Props</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Bookmaker Slug</th>
+              <th>Pre-Match Odds</th>
+              <th>Live Odds</th>
+              <th>Player Props</th>
+            </tr>
+          </thead>
+          <tbody id="books-tbody">
+            <tr><td colspan="4" class="empty">Run the GitHub Action to inspect your plan via /v4/account.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Edgeboard · Data via OddsPapi v4 REST API through GitHub Actions (API key never exposed in browser). All implied probabilities, de-vig estimates, and historical charts are for research only — never guarantees.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

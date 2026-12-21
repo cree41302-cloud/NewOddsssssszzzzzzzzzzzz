@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f19" />
+  <title>Edgeboard — OddsPapi NBA &amp; NFL Player Props</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">E</div>
+      <div>
+        <h1>Edgeboard</h1>
+        <p class="subtitle">OddsPapi NBA &amp; NFL Props · Hit Rate Analytics</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span id="status-badge" class="status-badge status-demo">Loading...</span>
+      <button id="refresh-btn" class="btn" type="button">Refresh</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="filters" aria-label="Prop filters">
+      <input id="search-input" type="search" placeholder="Search player, matchup, market, or book..." />
+      <select id="sport-filter" aria-label="Filter by sport">
+        <option value="all">NBA &amp; NFL</option>
+        <option value="NBA">NBA</option>
+        <option value="NFL">NFL</option>
+      </select>
+      <select id="bookmaker-filter" aria-label="Filter by sportsbook">
+        <option value="all">All Sportsbooks</option>
+      </select>
+      <select id="side-filter" aria-label="Filter by side">
+        <option value="all">All Sides</option>
+        <option value="over">Overs Only</option>
+        <option value="under">Unders Only</option>
+      </select>
+      <select id="min-l5-filter" aria-label="Filter by L5 hit rate">
+        <option value="0">Any L5 Hit Rate</option>
+        <option value="50">L5 ≥ 50%</option>
+        <option value="60">L5 ≥ 60%</option>
+        <option value="80">L5 ≥ 80%</option>
+      </select>
+    </section>
+
+    <section class="meta-bar">
+      <span id="prop-count">0 props</span>
+      <span id="last-updated">Last updated: —</span>
+    </section>
+
+    <section id="diagnostic-banner" class="diagnostic hidden" role="status"></section>
+
+    <section class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Player</th>
+            <th>Book</th>
+            <th>Market</th>
+            <th>Line</th>
+            <th>Odds</th>
+            <th>L5</th>
+            <th>L10</th>
+            <th>L15</th>
+            <th>H2H</th>
+            <th>SZN</th>
+          </tr>
+        </thead>
+        <tbody id="props-tbody">
+          <tr><td colspan="10" class="empty">Loading OddsPapi props...</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Odds sourced via OddsPapi through GitHub Actions. Historical hit rates are informational only and are never guarantees.</p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

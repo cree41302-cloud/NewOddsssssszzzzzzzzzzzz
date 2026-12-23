@@ -1,3 +1,7 @@
+let activeTab = 'probs';
+let devigMethod = localStorage.getItem('edgeboard_devig') || 'power';
+const devigSelect = document.getElementById('devig-select');
+if (devigSelect) devigSelect.value = devigMethod;
 const DATA_URL = './data/dashboard.json';
 const LEGACY_URL = './data/props.json';
 
@@ -100,11 +104,69 @@ function sportClass(sport) {
 }
 
 function classifyMarketCategory(m) {
+  if (m.category && ['moneyline', 'spread', 'total'].includes(m.category)) return m.category;
   const txt = `${m.marketType || ''} ${m.marketName || ''}`.toLowerCase();
   if (m.marketType === '1x2' || /moneyline|winner|full time result/.test(txt)) return 'moneyline';
   if (/spread|handicap|\bah\b/.test(txt)) return 'spread';
   if (/total|over\/under|\bo\/u\b/.test(txt)) return 'total';
   return 'other';
+}
+
+function devigPrices(pricesArray) {
+  const implied = pricesArray.map((p) => 1 / p);
+  const rawSum = implied.reduce((a, b) => a + b, 0);
+  const vigPct = (rawSum - 1) * 100;
+
+  if (devigMethod === 'power' && Math.abs(rawSum - 1) > 1e-6) {
+    // Solve sum((1/d_i)^k) = 1 via binary search (corrects favorite-longshot bias)
+    let lo = 0.05;
+    let hi = 10;
+    for (let i = 0; i < 60; i++) {
+      const mid = (lo + hi) / 2;
+      const s = implied.reduce((acc, q) => acc + Math.pow(q, mid), 0);
+      if (s > 1) lo = mid;
+      else hi = mid;
+    }
+    const k = (lo + hi) / 2;
+    const powered = implied.map((q) => Math.pow(q, k));
+    const norm = powered.reduce((a, b) => a + b, 0);
+    return { probs: powered.map((v) => v / norm), vigPct };
+  }
+
+  return { probs: implied.map((q) => q / rawSum), vigPct };
+}
+
+function resolveSharpBook(market, availableBooks, activeOnly = true) {
+  const outcomeIds = (market.outcomes || []).map((o) => String(o.outcomeId));
+  const isComplete = (slug) => {
+    const entry = getQuotesForBook(market, slug, activeOnly);
+    return Boolean(entry && outcomeIds.length >= 2 && outcomeIds.every((oid) => entry.prices?.[oid]?.price > 1));
+  };
+
+  if (selectedSharpBook !== 'auto' && isComplete(selectedSharpBook)) {
+    return selectedSharpBook;
+  }
+  for (const candidate of SHARP_PRIORITY) {
+    if (isComplete(candidate)) return candidate;
+  }
+  for (const b of availableBooks) {
+    if (/pinnacle|singbet|sbobet/i.test(b) && isComplete(b)) return b;
+  }
+
+  // Fallback for 1-book Ultra-Saver runs: pick complete active book with lowest vig
+  let bestSlug = null;
+  let bestAbsVig = Infinity;
+  for (const slug of Object.keys(market.books || {})) {
+    if (!isComplete(slug)) continue;
+    const entry = market.books[slug];
+    const sum = outcomeIds.reduce((acc, oid) => acc + 1 / entry.prices[oid].price, 0);
+    const diff = Math.abs(sum - 1);
+    if (diff < bestAbsVig) {
+      bestAbsVig = diff;
+      bestSlug = slug;
+    }
+  }
+  return bestSlug;
 }
 
 function getAllActiveBooksInGames(games) {
@@ -139,24 +201,20 @@ function getQuotesForBook(market, bookSlug, activeOnly) {
   return entry;
 }
 
-function computeMarketAnalytics(market, activeOnly, allBooks) {
-  const outcomeIds = (market.outcomes || []).map((o) => String(o.outcomeId));
-  if (outcomeIds.length < 2) return null;
+const sharpBook = resolveSharpBook(market, allBooks, activeOnly);
+  const sharpEntry = sharpBook ? getQuotesForBook(market, sharpBook, activeOnly) : null;
+  let fairProbs = null;
+  let sharpVigPct = null;
 
-  const bestByOutcome = {};
-  let hasAnyBook = false;
-
-  for (const [slug, entry] of Object.entries(market.books || {})) {
-    if (activeOnly && entry.bookmakerIsActive === false) continue;
-    if (entry.suspended) continue;
-    hasAnyBook = true;
-
-    for (const oid of outcomeIds) {
-      const q = entry.prices?.[oid];
-      if (!q || !q.price || q.price <= 1) continue;
-      if (!bestByOutcome[oid] || q.price > bestByOutcome[oid].price) {
-        bestByOutcome[oid] = { ...q, book: slug, fixturePath: entry.fixturePath || null };
-      }
+  if (sharpEntry && outcomeIds.every((oid) => sharpEntry.prices?.[oid]?.price > 1)) {
+    const pricesArr = outcomeIds.map((oid) => sharpEntry.prices[oid].price);
+    const res = devigPrices(pricesArr);
+    sharpVigPct = res.vigPct;
+    fairProbs = {};
+    outcomeIds.forEach((oid, idx) => {
+      fairProbs[oid] = res.probs[idx];
+    });
+  }
     }
   }
 
@@ -331,7 +389,175 @@ function renderKpis(filteredGames, arbs, evs) {
   document.getElementById('cnt-props').textContent = String((dashboard?.props || []).length);
   document.getElementById('cnt-books').textContent = String((acct?.bookmakers || []).length);
 }
+function fmtPct(p) {
+  return Number.isFinite(p) ? `${(p * 100).toFixed(1)}%` : '—';
+}
 
+function pickPrimaryAndAlts(markets) {
+  if (!markets.length) return { primary: null, alts: [] };
+  const idx = markets.findIndex((m) => m.isPrimaryLine);
+  const pIdx = idx >= 0 ? idx : 0;
+  return {
+    primary: markets[pIdx],
+    alts: markets.filter((_, i) => i !== pIdx),
+  };
+}
+
+function buildProbMarketColumn(title, primary, alts, activeOnly, allBooks, colorClass) {
+  if (!primary) {
+    return `
+      <div class="prob-col">
+        <div class="prob-col-head"><span>${esc(title)}</span></div>
+        <div class="prob-empty">No line posted in snapshot</div>
+      </div>
+    `;
+  }
+
+  const stats = computeMarketAnalytics(primary, activeOnly, allBooks);
+  const outcomes = primary.outcomes || [];
+  const sharpEntry = stats?.sharpBook ? getQuotesForBook(primary, stats.sharpBook, activeOnly) : null;
+
+  if (!stats || !stats.fairProbs) {
+    return `
+      <div class="prob-col">
+        <div class="prob-col-head"><span>${esc(title)}</span></div>
+        <div class="prob-empty">Waiting on complete 2-sided odds</div>
+      </div>
+    `;
+  }
+
+  const isTwoWay = outcomes.length === 2;
+  const p0 = stats.fairProbs[String(outcomes[0].outcomeId)] ?? 0;
+  const p1 = outcomes[1] ? (stats.fairProbs[String(outcomes[1].outcomeId)] ?? 0) : 0;
+
+  const lineBadge = primary.category === 'total' && primary.handicap
+    ? `<span class="prob-line-badge">Line ${esc(primary.handicap)}</span>`
+    : primary.category === 'spread' && primary.handicap != null
+    ? `<span class="prob-line-badge">${primary.handicap === 0 ? 'PK' : `${primary.handicap > 0 ? '+' : ''}${esc(primary.handicap)}`}</span>`
+    : '';
+
+  const splitBar = isTwoWay ? `
+    <div class="prob-bar">
+      <div class="prob-bar-fill ${colorClass}-a" style="width:${(p0 * 100).toFixed(1)}%"></div>
+      <div class="prob-bar-fill ${colorClass}-b" style="width:${(p1 * 100).toFixed(1)}%"></div>
+    </div>
+  ` : '';
+
+  const rowsHtml = outcomes
+    .map((o, idx) => {
+      const oid = String(o.outcomeId);
+      const prob = stats.fairProbs[oid];
+      const fairDec = prob > 0 ? 1 / prob : null;
+      const rawQ = sharpEntry?.prices?.[oid];
+      const hint = primary.category === 'total'
+        ? (o.side === 'over' ? ' (Higher)' : o.side === 'under' ? ' (Lower)' : '')
+        : '';
+      return `
+        <div class="prob-row ${idx === 0 && prob >= (p1 || 0) ? 'is-fav' : idx === 1 && prob > p0 ? 'is-fav' : ''}">
+          <div class="prob-name">${esc(o.outcomeName)}${hint ? `<span class="muted"> ${esc(hint)}</span>` : ''}</div>
+          <div class="prob-nums">
+            <strong class="prob-pct">${fmtPct(prob)}</strong>
+            <span class="sub-cell">Fair ${esc(formatPrice(fairDec))} · Raw ${esc(formatPrice(rawQ))}</span>
+          </div>
+        </div>
+      `;
+    })
+    .join('');
+
+  let altHtml = '';
+  if (alts.length > 0) {
+    const altRows = alts
+      .map((am) => {
+        const aStats = computeMarketAnalytics(am, activeOnly, allBooks);
+        if (!aStats?.fairProbs) return '';
+        const aOuts = am.outcomes || [];
+        if (aOuts.length < 2) return '';
+        return `
+          <tr>
+            <td>${esc(aOuts[0].outcomeName)}</td>
+            <td><strong>${fmtPct(aStats.fairProbs[String(aOuts[0].outcomeId)])}</strong></td>
+            <td>${esc(aOuts[1].outcomeName)}</td>
+            <td><strong>${fmtPct(aStats.fairProbs[String(aOuts[1].outcomeId)])}</strong></td>
+          </tr>
+        `;
+      })
+      .filter(Boolean)
+      .join('');
+
+    if (altRows) {
+      altHtml = `
+        <details class="alt-ladder">
+          <summary>Alternate lines (${alts.length})</summary>
+          <table class="alt-table">
+            <tbody>${altRows}</tbody>
+          </table>
+        </details>
+      `;
+    }
+  }
+
+  return `
+    <div class="prob-col">
+      <div class="prob-col-head">
+        <span>${esc(title)}</span>
+        ${lineBadge}
+      </div>
+      ${splitBar}
+      <div class="prob-rows">${rowsHtml}</div>
+      <div class="prob-foot">
+        Ref: <strong>${esc(stats.sharpBook)}</strong> · Vig removed: ${stats.sharpVigPct.toFixed(2)}%
+      </div>
+      ${altHtml}
+    </div>
+  `;
+}
+
+function renderProbabilitiesTab(games) {
+  const container = document.getElementById('probs-list');
+  const note = document.getElementById('probs-note');
+  const activeOnly = activeOnlyToggle.checked;
+  const allBooks = getAllActiveBooksInGames(dashboard?.games || []);
+  const lr = dashboard?.lastRunStats;
+
+  if (lr) {
+    note.classList.remove('hidden');
+    note.innerHTML = `Showing no-vig implied probabilities (<strong>${devigMethod === 'power' ? 'Power' : 'Proportional'}</strong> de-vig). Last sync used <strong>${esc(lr.creditsUsed)} req</strong> across <strong>${esc((dashboard.leagues || []).join(', ') || 'selected leagues')}</strong> (books: <code>${esc((lr.booksQueried || []).join(', ') || 'none')}</code>). Informational estimates only.`;
+  } else {
+    note.classList.add('hidden');
+  }
+
+  if (!games.length) {
+    container.innerHTML = `<div class="table-wrap"><div class="empty">No upcoming games with odds yet. Run <strong>Actions → Update Edgeboard (Free Tier)</strong> (default cost: 1 req/run after initial setup).</div></div>`;
+    return;
+  }
+
+  container.innerHTML = games
+    .map((g) => {
+      const ml = pickPrimaryAndAlts((g.markets || []).filter((m) => classifyMarketCategory(m) === 'moneyline'));
+      const totals = pickPrimaryAndAlts((g.markets || []).filter((m) => classifyMarketCategory(m) === 'total'));
+      const spreads = pickPrimaryAndAlts((g.markets || []).filter((m) => classifyMarketCategory(m) === 'spread'));
+
+      return `
+        <article class="game-card">
+          <div class="game-header">
+            <div class="game-title">
+              <span class="${sportClass(g.sport)}">${esc(g.sport)}</span>
+              <span>${esc(g.matchup)}</span>
+            </div>
+            <div class="game-meta">
+              ${esc(formatTimeShort(g.startTime))} · ${esc(g.statusName || 'Pre-Game')}
+            </div>
+          </div>
+          <div class="prob-grid">
+            ${buildProbMarketColumn('Win Probability', ml.primary, [], activeOnly, allBooks, 'ml')}
+            ${buildProbMarketColumn('Total (Higher / Lower)', totals.primary, totals.alts, activeOnly, allBooks, 'tot')}
+            ${buildProbMarketColumn('Spread / Handicap', spreads.primary, spreads.alts, activeOnly, allBooks, 'spr')}
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+}
 function renderOddsBoard(games) {
   const container = document.getElementById('odds-list');
   const activeOnly = activeOnlyToggle.checked;

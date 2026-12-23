@@ -1,10 +1,9 @@
 {
   "status": "live",
-  "lastUpdated": "2026-12-23T18:51:43.504Z",
+  "lastUpdated": "2026-12-23T18:59:20.153Z",
   "leagues": [
     "NBA",
-    "NFL",
-    "MLB"
+    "NFL"
   ],
   "lastRunStats": {
     "mode": "ultra_saver",
@@ -25,7 +24,7 @@
   },
   "account": {
     "isActive": true,
-    "requestCount": 10,
+    "requestCount": 11,
     "requestLimit": 250,
     "sportIds": [
       10,
@@ -8697,45 +8696,45 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "111": {
-                  "price": 2.78,
-                  "priceAmerican": "178",
-                  "priceFractional": "89/50",
+                  "price": 2.81,
+                  "priceAmerican": "181",
+                  "priceFractional": "181/100",
                   "limit": 9000,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "112": {
-                  "price": 1.497,
-                  "priceAmerican": "-201",
-                  "priceFractional": "49/99",
-                  "limit": 18108,
+                  "price": 1.49,
+                  "priceAmerican": "-204",
+                  "priceFractional": "49/100",
+                  "limit": 18367,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
           }
         },
         {
-          "marketId": "11254",
+          "marketId": "11256",
           "marketName": "Over Under (incl. overtime)",
           "marketType": "totals",
           "category": "total",
           "scope": "ot",
           "isThreeWay": false,
           "period": "result",
-          "handicap": 224.5,
+          "handicap": 225.5,
           "outcomes": [
             {
-              "outcomeId": 11254,
-              "outcomeName": "Over 224.5",
+              "outcomeId": 11256,
+              "outcomeName": "Over 225.5",
               "side": "over"
             },
             {
-              "outcomeId": 11255,
-              "outcomeName": "Under 224.5",
+              "outcomeId": 11257,
+              "outcomeName": "Under 225.5",
               "side": "under"
             }
           ],
@@ -8746,123 +8745,23 @@
               "suspended": false,
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
-                "11254": {
-                  "price": 1.909,
-                  "priceAmerican": "-110",
-                  "priceFractional": "10/11",
-                  "limit": 6188,
+                "11256": {
+                  "price": 1.934,
+                  "priceAmerican": "-107",
+                  "priceFractional": "85/91",
+                  "limit": 6022,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
-                "11255": {
-                  "price": 1.98,
-                  "priceAmerican": "-102",
-                  "priceFractional": "49/50",
-                  "limit": 5739,
+                "11257": {
+                  "price": 1.952,
+                  "priceAmerican": "-105",
+                  "priceFractional": "79/83",
+                  "limit": 5908,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                }
-              }
-            }
-          }
-        },
-        {
-          "marketId": "11250",
-          "marketName": "Over Under (incl. overtime)",
-          "marketType": "totals",
-          "category": "total",
-          "scope": "ot",
-          "isThreeWay": false,
-          "period": "result",
-          "handicap": 222.5,
-          "outcomes": [
-            {
-              "outcomeId": 11250,
-              "outcomeName": "Over 222.5",
-              "side": "over"
-            },
-            {
-              "outcomeId": 11251,
-              "outcomeName": "Under 222.5",
-              "side": "under"
-            }
-          ],
-          "isPrimaryLine": false,
-          "books": {
-            "pinnacle": {
-              "bookmakerIsActive": true,
-              "suspended": false,
-              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
-              "prices": {
-                "11250": {
-                  "price": 1.74,
-                  "priceAmerican": "-135",
-                  "priceFractional": "37/50",
-                  "limit": 7601,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                },
-                "11251": {
-                  "price": 2.18,
-                  "priceAmerican": "118",
-                  "priceFractional": "59/50",
-                  "limit": 5625,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                }
-              }
-            }
-          }
-        },
-        {
-          "marketId": "113124",
-          "marketName": "Over Under (incl. overtime)",
-          "marketType": "totals",
-          "category": "total",
-          "scope": "ot",
-          "isThreeWay": false,
-          "period": "result",
-          "handicap": 223,
-          "outcomes": [
-            {
-              "outcomeId": 113124,
-              "outcomeName": "Over 223",
-              "side": "over"
-            },
-            {
-              "outcomeId": 113125,
-              "outcomeName": "Under 223",
-              "side": "under"
-            }
-          ],
-          "isPrimaryLine": false,
-          "books": {
-            "pinnacle": {
-              "bookmakerIsActive": true,
-              "suspended": false,
-              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
-              "prices": {
-                "113124": {
-                  "price": 1.775,
-                  "priceAmerican": "-129",
-                  "priceFractional": "31/40",
-                  "limit": 7258,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                },
-                "113125": {
-                  "price": 2.13,
-                  "priceAmerican": "113",
-                  "priceFractional": "113/100",
-                  "limit": 5625,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -8897,22 +8796,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11252": {
-                  "price": 1.813,
-                  "priceAmerican": "-123",
-                  "priceFractional": "74/91",
-                  "limit": 6918,
+                  "price": 1.763,
+                  "priceAmerican": "-131",
+                  "priceFractional": "74/97",
+                  "limit": 7372,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11253": {
-                  "price": 2.07,
-                  "priceAmerican": "107",
-                  "priceFractional": "107/100",
+                  "price": 2.14,
+                  "priceAmerican": "114",
+                  "priceFractional": "57/50",
                   "limit": 5625,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -8947,22 +8846,72 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "113126": {
-                  "price": 1.854,
-                  "priceAmerican": "-117",
-                  "priceFractional": "76/89",
-                  "limit": 6586,
+                  "price": 1.8,
+                  "priceAmerican": "-125",
+                  "priceFractional": "4/5",
+                  "limit": 7031,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "113127": {
-                  "price": 2.02,
-                  "priceAmerican": "102",
-                  "priceFractional": "51/50",
+                  "price": 2.09,
+                  "priceAmerican": "109",
+                  "priceFractional": "109/100",
                   "limit": 5625,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                }
+              }
+            }
+          }
+        },
+        {
+          "marketId": "11254",
+          "marketName": "Over Under (incl. overtime)",
+          "marketType": "totals",
+          "category": "total",
+          "scope": "ot",
+          "isThreeWay": false,
+          "period": "result",
+          "handicap": 224.5,
+          "outcomes": [
+            {
+              "outcomeId": 11254,
+              "outcomeName": "Over 224.5",
+              "side": "over"
+            },
+            {
+              "outcomeId": 11255,
+              "outcomeName": "Under 224.5",
+              "side": "under"
+            }
+          ],
+          "isPrimaryLine": false,
+          "books": {
+            "pinnacle": {
+              "bookmakerIsActive": true,
+              "suspended": false,
+              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
+              "prices": {
+                "11254": {
+                  "price": 1.847,
+                  "priceAmerican": "-118",
+                  "priceFractional": "72/85",
+                  "limit": 6641,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                },
+                "11255": {
+                  "price": 2.03,
+                  "priceAmerican": "103",
+                  "priceFractional": "103/100",
+                  "limit": 5625,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -8997,72 +8946,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "113128": {
-                  "price": 1.943,
-                  "priceAmerican": "-106",
-                  "priceFractional": "33/35",
-                  "limit": 5965,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                },
-                "113129": {
-                  "price": 1.925,
-                  "priceAmerican": "-108",
-                  "priceFractional": "37/40",
-                  "limit": 6081,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                }
-              }
-            }
-          }
-        },
-        {
-          "marketId": "11256",
-          "marketName": "Over Under (incl. overtime)",
-          "marketType": "totals",
-          "category": "total",
-          "scope": "ot",
-          "isThreeWay": false,
-          "period": "result",
-          "handicap": 225.5,
-          "outcomes": [
-            {
-              "outcomeId": 11256,
-              "outcomeName": "Over 225.5",
-              "side": "over"
-            },
-            {
-              "outcomeId": 11257,
-              "outcomeName": "Under 225.5",
-              "side": "under"
-            }
-          ],
-          "isPrimaryLine": false,
-          "books": {
-            "pinnacle": {
-              "bookmakerIsActive": true,
-              "suspended": false,
-              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
-              "prices": {
-                "11256": {
-                  "price": 1.99,
-                  "priceAmerican": "-101",
-                  "priceFractional": "99/100",
-                  "limit": 5681,
-                  "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
-                },
-                "11257": {
                   "price": 1.884,
                   "priceAmerican": "-113",
                   "priceFractional": "61/69",
                   "limit": 6363,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                },
+                "113129": {
+                  "price": 1.99,
+                  "priceAmerican": "-101",
+                  "priceFractional": "99/100",
+                  "limit": 5681,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9097,22 +8996,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "113130": {
-                  "price": 2.03,
-                  "priceAmerican": "103",
-                  "priceFractional": "103/100",
-                  "limit": 5625,
+                  "price": 1.97,
+                  "priceAmerican": "-103",
+                  "priceFractional": "97/100",
+                  "limit": 5798,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "113131": {
-                  "price": 1.847,
-                  "priceAmerican": "-118",
-                  "priceFractional": "72/85",
-                  "limit": 6641,
+                  "price": 1.9,
+                  "priceAmerican": "-111",
+                  "priceFractional": "9/10",
+                  "limit": 6250,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9147,22 +9046,122 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11258": {
-                  "price": 2.08,
-                  "priceAmerican": "108",
-                  "priceFractional": "27/25",
+                  "price": 2.02,
+                  "priceAmerican": "102",
+                  "priceFractional": "51/50",
                   "limit": 5625,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11259": {
-                  "price": 1.806,
-                  "priceAmerican": "-124",
-                  "priceFractional": "54/67",
-                  "limit": 6978,
+                  "price": 1.862,
+                  "priceAmerican": "-116",
+                  "priceFractional": "25/29",
+                  "limit": 6525,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                }
+              }
+            }
+          }
+        },
+        {
+          "marketId": "113132",
+          "marketName": "Over Under (incl. overtime)",
+          "marketType": "totals",
+          "category": "total",
+          "scope": "ot",
+          "isThreeWay": false,
+          "period": "result",
+          "handicap": 227,
+          "outcomes": [
+            {
+              "outcomeId": 113132,
+              "outcomeName": "Over 227",
+              "side": "over"
+            },
+            {
+              "outcomeId": 113133,
+              "outcomeName": "Under 227",
+              "side": "under"
+            }
+          ],
+          "isPrimaryLine": false,
+          "books": {
+            "pinnacle": {
+              "bookmakerIsActive": true,
+              "suspended": false,
+              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
+              "prices": {
+                "113132": {
+                  "price": 2.07,
+                  "priceAmerican": "107",
+                  "priceFractional": "107/100",
+                  "limit": 5625,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                },
+                "113133": {
+                  "price": 1.819,
+                  "priceAmerican": "-122",
+                  "priceFractional": "77/94",
+                  "limit": 6868,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                }
+              }
+            }
+          }
+        },
+        {
+          "marketId": "11260",
+          "marketName": "Over Under (incl. overtime)",
+          "marketType": "totals",
+          "category": "total",
+          "scope": "ot",
+          "isThreeWay": false,
+          "period": "result",
+          "handicap": 227.5,
+          "outcomes": [
+            {
+              "outcomeId": 11260,
+              "outcomeName": "Over 227.5",
+              "side": "over"
+            },
+            {
+              "outcomeId": 11261,
+              "outcomeName": "Under 227.5",
+              "side": "under"
+            }
+          ],
+          "isPrimaryLine": false,
+          "books": {
+            "pinnacle": {
+              "bookmakerIsActive": true,
+              "suspended": false,
+              "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
+              "prices": {
+                "11260": {
+                  "price": 2.11,
+                  "priceAmerican": "111",
+                  "priceFractional": "111/100",
+                  "limit": 5625,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
+                },
+                "11261": {
+                  "price": 1.781,
+                  "priceAmerican": "-128",
+                  "priceFractional": "57/73",
+                  "limit": 7202,
+                  "mainLine": false,
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9197,22 +9196,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11478": {
-                  "price": 1.925,
-                  "priceAmerican": "-108",
-                  "priceFractional": "37/40",
-                  "limit": 16216,
+                  "price": 1.934,
+                  "priceAmerican": "-107",
+                  "priceFractional": "85/91",
+                  "limit": 16059,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11479": {
-                  "price": 1.98,
-                  "priceAmerican": "-102",
-                  "priceFractional": "49/50",
-                  "limit": 15306,
+                  "price": 1.97,
+                  "priceAmerican": "-103",
+                  "priceFractional": "97/100",
+                  "limit": 15463,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9247,22 +9246,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11470": {
-                  "price": 2.24,
-                  "priceAmerican": "124",
-                  "priceFractional": "31/25",
+                  "price": 2.26,
+                  "priceAmerican": "126",
+                  "priceFractional": "63/50",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11471": {
-                  "price": 1.714,
-                  "priceAmerican": "-140",
-                  "priceFractional": "5/7",
-                  "limit": 21008,
+                  "price": 1.704,
+                  "priceAmerican": "-142",
+                  "priceFractional": "69/98",
+                  "limit": 21306,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9297,22 +9296,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11472": {
-                  "price": 2.16,
-                  "priceAmerican": "116",
-                  "priceFractional": "29/25",
+                  "price": 2.18,
+                  "priceAmerican": "118",
+                  "priceFractional": "59/50",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11473": {
-                  "price": 1.763,
-                  "priceAmerican": "-131",
-                  "priceFractional": "74/97",
-                  "limit": 19659,
+                  "price": 1.751,
+                  "priceAmerican": "-133",
+                  "priceFractional": "3/4",
+                  "limit": 19973,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9347,22 +9346,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11474": {
-                  "price": 2.08,
-                  "priceAmerican": "108",
-                  "priceFractional": "27/25",
+                  "price": 2.1,
+                  "priceAmerican": "110",
+                  "priceFractional": "11/10",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11475": {
-                  "price": 1.826,
-                  "priceAmerican": "-121",
-                  "priceFractional": "19/23",
-                  "limit": 18159,
+                  "price": 1.813,
+                  "priceAmerican": "-123",
+                  "priceFractional": "74/91",
+                  "limit": 18450,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9397,22 +9396,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11476": {
-                  "price": 2,
-                  "priceAmerican": "100",
-                  "priceFractional": "1/1",
+                  "price": 2.01,
+                  "priceAmerican": "101",
+                  "priceFractional": "101/100",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11477": {
-                  "price": 1.892,
-                  "priceAmerican": "-112",
-                  "priceFractional": "33/37",
-                  "limit": 16816,
+                  "price": 1.877,
+                  "priceAmerican": "-114",
+                  "priceFractional": "57/65",
+                  "limit": 17103,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9447,22 +9446,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11480": {
-                  "price": 1.84,
-                  "priceAmerican": "-119",
-                  "priceFractional": "21/25",
-                  "limit": 17857,
+                  "price": 1.854,
+                  "priceAmerican": "-117",
+                  "priceFractional": "76/89",
+                  "limit": 17564,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11481": {
-                  "price": 2.06,
-                  "priceAmerican": "106",
-                  "priceFractional": "53/50",
+                  "price": 2.04,
+                  "priceAmerican": "104",
+                  "priceFractional": "26/25",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9497,22 +9496,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11482": {
-                  "price": 1.775,
-                  "priceAmerican": "-129",
-                  "priceFractional": "31/40",
-                  "limit": 19354,
+                  "price": 1.787,
+                  "priceAmerican": "-127",
+                  "priceFractional": "48/61",
+                  "limit": 19059,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11483": {
-                  "price": 2.15,
-                  "priceAmerican": "115",
-                  "priceFractional": "23/20",
+                  "price": 2.13,
+                  "priceAmerican": "113",
+                  "priceFractional": "113/100",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9547,22 +9546,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11484": {
-                  "price": 1.719,
-                  "priceAmerican": "-139",
-                  "priceFractional": "64/89",
-                  "limit": 20862,
+                  "price": 1.729,
+                  "priceAmerican": "-137",
+                  "priceFractional": "35/48",
+                  "limit": 20576,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11485": {
-                  "price": 2.23,
-                  "priceAmerican": "123",
-                  "priceFractional": "123/100",
+                  "price": 2.21,
+                  "priceAmerican": "121",
+                  "priceFractional": "121/100",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9597,22 +9596,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642322572",
               "prices": {
                 "11486": {
-                  "price": 1.671,
-                  "priceAmerican": "-149",
-                  "priceFractional": "51/76",
-                  "limit": 22354,
+                  "price": 1.68,
+                  "priceAmerican": "-147",
+                  "priceFractional": "17/25",
+                  "limit": 22058,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 },
                 "11487": {
-                  "price": 2.32,
-                  "priceAmerican": "132",
-                  "priceFractional": "33/25",
+                  "price": 2.3,
+                  "priceAmerican": "130",
+                  "priceFractional": "13/10",
                   "limit": 15000,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:50:46.751Z",
-                  "bookmakerChangedAt": "2026-12-23T18:50:46.463Z"
+                  "changedAt": "2026-12-23T18:58:33.937Z",
+                  "bookmakerChangedAt": "2026-12-23T18:58:33.760Z"
                 }
               }
             }
@@ -9659,22 +9658,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "111": {
-                  "price": 1.378,
-                  "priceAmerican": "-265",
-                  "priceFractional": "31/82",
-                  "limit": 5952,
+                  "price": 1.401,
+                  "priceAmerican": "-249",
+                  "priceFractional": "2/5",
+                  "limit": 5610,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "112": {
-                  "price": 3.29,
-                  "priceAmerican": "229",
-                  "priceFractional": "229/100",
+                  "price": 3.18,
+                  "priceAmerican": "218",
+                  "priceFractional": "109/50",
                   "limit": 2250,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9714,8 +9713,8 @@
                   "priceFractional": "33/37",
                   "limit": 1681,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "113113": {
                   "price": 2,
@@ -9723,8 +9722,8 @@
                   "priceFractional": "1/1",
                   "limit": 1500,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9759,13 +9758,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "113108": {
-                  "price": 1.735,
-                  "priceAmerican": "-136",
-                  "priceFractional": "61/83",
-                  "limit": 2040,
+                  "price": 1.729,
+                  "priceAmerican": "-137",
+                  "priceFractional": "35/48",
+                  "limit": 2057,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "113109": {
                   "price": 2.19,
@@ -9773,8 +9772,8 @@
                   "priceFractional": "119/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9814,8 +9813,8 @@
                   "priceFractional": "10/13",
                   "limit": 1950,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11237": {
                   "price": 2.13,
@@ -9823,8 +9822,8 @@
                   "priceFractional": "113/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9864,8 +9863,8 @@
                   "priceFractional": "54/67",
                   "limit": 1861,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "113111": {
                   "price": 2.08,
@@ -9873,8 +9872,8 @@
                   "priceFractional": "27/25",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9914,8 +9913,8 @@
                   "priceFractional": "72/85",
                   "limit": 1770,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11239": {
                   "price": 2.03,
@@ -9923,8 +9922,8 @@
                   "priceFractional": "103/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -9964,8 +9963,8 @@
                   "priceFractional": "37/40",
                   "limit": 1621,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11241": {
                   "price": 1.943,
@@ -9973,8 +9972,8 @@
                   "priceFractional": "33/35",
                   "limit": 1590,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10014,8 +10013,8 @@
                   "priceFractional": "97/100",
                   "limit": 1546,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "113115": {
                   "price": 1.892,
@@ -10023,8 +10022,8 @@
                   "priceFractional": "33/37",
                   "limit": 1681,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10064,8 +10063,8 @@
                   "priceFractional": "51/50",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11243": {
                   "price": 1.854,
@@ -10073,8 +10072,8 @@
                   "priceFractional": "76/89",
                   "limit": 1756,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10109,13 +10108,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "113116": {
-                  "price": 2.08,
-                  "priceAmerican": "108",
-                  "priceFractional": "27/25",
+                  "price": 2.07,
+                  "priceAmerican": "107",
+                  "priceFractional": "107/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "113117": {
                   "price": 1.813,
@@ -10123,8 +10122,8 @@
                   "priceFractional": "74/91",
                   "limit": 1845,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10159,22 +10158,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11428": {
-                  "price": 1.943,
-                  "priceAmerican": "-106",
-                  "priceFractional": "33/35",
-                  "limit": 3976,
+                  "price": 2,
+                  "priceAmerican": "100",
+                  "priceFractional": "1/1",
+                  "limit": 3750,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11429": {
-                  "price": 1.961,
-                  "priceAmerican": "-104",
-                  "priceFractional": "74/77",
-                  "limit": 3902,
+                  "price": 1.909,
+                  "priceAmerican": "-110",
+                  "priceFractional": "10/11",
+                  "limit": 4125,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10209,22 +10208,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11420": {
-                  "price": 2.27,
-                  "priceAmerican": "127",
-                  "priceFractional": "127/100",
+                  "price": 2.35,
+                  "priceAmerican": "135",
+                  "priceFractional": "27/20",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11421": {
-                  "price": 1.699,
-                  "priceAmerican": "-143",
-                  "priceFractional": "65/93",
-                  "limit": 5364,
+                  "price": 1.657,
+                  "priceAmerican": "-152",
+                  "priceFractional": "23/35",
+                  "limit": 5707,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10259,22 +10258,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11422": {
-                  "price": 2.18,
-                  "priceAmerican": "118",
-                  "priceFractional": "59/50",
+                  "price": 2.26,
+                  "priceAmerican": "126",
+                  "priceFractional": "63/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11423": {
-                  "price": 1.751,
-                  "priceAmerican": "-133",
-                  "priceFractional": "3/4",
-                  "limit": 4993,
+                  "price": 1.704,
+                  "priceAmerican": "-142",
+                  "priceFractional": "69/98",
+                  "limit": 5326,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10309,22 +10308,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11424": {
-                  "price": 2.1,
-                  "priceAmerican": "110",
-                  "priceFractional": "11/10",
+                  "price": 2.17,
+                  "priceAmerican": "117",
+                  "priceFractional": "117/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11425": {
-                  "price": 1.806,
-                  "priceAmerican": "-124",
-                  "priceFractional": "54/67",
-                  "limit": 4652,
+                  "price": 1.757,
+                  "priceAmerican": "-132",
+                  "priceFractional": "53/70",
+                  "limit": 4953,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10359,22 +10358,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11426": {
-                  "price": 2.02,
-                  "priceAmerican": "102",
-                  "priceFractional": "51/50",
+                  "price": 2.08,
+                  "priceAmerican": "108",
+                  "priceFractional": "27/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11427": {
-                  "price": 1.877,
-                  "priceAmerican": "-114",
-                  "priceFractional": "57/65",
-                  "limit": 4275,
+                  "price": 1.819,
+                  "priceAmerican": "-122",
+                  "priceFractional": "77/94",
+                  "limit": 4578,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10409,22 +10408,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11430": {
-                  "price": 1.854,
-                  "priceAmerican": "-117",
-                  "priceFractional": "76/89",
-                  "limit": 4391,
+                  "price": 1.909,
+                  "priceAmerican": "-110",
+                  "priceFractional": "10/11",
+                  "limit": 4125,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11431": {
-                  "price": 2.04,
-                  "priceAmerican": "104",
-                  "priceFractional": "26/25",
-                  "limit": 3750,
+                  "price": 1.98,
+                  "priceAmerican": "-102",
+                  "priceFractional": "49/50",
+                  "limit": 3826,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10459,22 +10458,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11432": {
-                  "price": 1.793,
-                  "priceAmerican": "-126",
-                  "priceFractional": "23/29",
-                  "limit": 4728,
+                  "price": 1.84,
+                  "priceAmerican": "-119",
+                  "priceFractional": "21/25",
+                  "limit": 4464,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11433": {
-                  "price": 2.12,
-                  "priceAmerican": "112",
-                  "priceFractional": "28/25",
+                  "price": 2.06,
+                  "priceAmerican": "106",
+                  "priceFractional": "53/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10509,22 +10508,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11434": {
-                  "price": 1.735,
-                  "priceAmerican": "-136",
-                  "priceFractional": "61/83",
-                  "limit": 5102,
+                  "price": 1.781,
+                  "priceAmerican": "-128",
+                  "priceFractional": "57/73",
+                  "limit": 4801,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11435": {
-                  "price": 2.21,
-                  "priceAmerican": "121",
-                  "priceFractional": "121/100",
+                  "price": 2.14,
+                  "priceAmerican": "114",
+                  "priceFractional": "57/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -10559,22 +10558,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318240",
               "prices": {
                 "11436": {
-                  "price": 1.684,
-                  "priceAmerican": "-146",
-                  "priceFractional": "13/19",
-                  "limit": 5482,
+                  "price": 1.729,
+                  "priceAmerican": "-137",
+                  "priceFractional": "35/48",
+                  "limit": 5144,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 },
                 "11437": {
-                  "price": 2.29,
-                  "priceAmerican": "129",
-                  "priceFractional": "129/100",
+                  "price": 2.22,
+                  "priceAmerican": "122",
+                  "priceFractional": "61/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:51:07.730Z",
-                  "bookmakerChangedAt": "2026-12-23T18:51:07.487Z"
+                  "changedAt": "2026-12-23T18:57:07.469Z",
+                  "bookmakerChangedAt": "2026-12-23T18:57:07.210Z"
                 }
               }
             }
@@ -11583,13 +11582,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "111": {
-                  "price": 2.14,
-                  "priceAmerican": "114",
-                  "priceFractional": "57/50",
+                  "price": 2.15,
+                  "priceAmerican": "115",
+                  "priceFractional": "23/20",
                   "limit": 2250,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "112": {
                   "price": 1.775,
@@ -11597,8 +11596,8 @@
                   "priceFractional": "31/40",
                   "limit": 2903,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11633,22 +11632,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "113130": {
-                  "price": 1.99,
-                  "priceAmerican": "-101",
-                  "priceFractional": "99/100",
-                  "limit": 1515,
+                  "price": 1.925,
+                  "priceAmerican": "-108",
+                  "priceFractional": "37/40",
+                  "limit": 1621,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "113131": {
-                  "price": 1.877,
-                  "priceAmerican": "-114",
-                  "priceFractional": "57/65",
-                  "limit": 1710,
+                  "price": 1.943,
+                  "priceAmerican": "-106",
+                  "priceFractional": "33/35",
+                  "limit": 1590,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11683,22 +11682,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "113126": {
-                  "price": 1.8,
-                  "priceAmerican": "-125",
-                  "priceFractional": "4/5",
-                  "limit": 1875,
+                  "price": 1.74,
+                  "priceAmerican": "-135",
+                  "priceFractional": "37/50",
+                  "limit": 2027,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "113127": {
-                  "price": 2.05,
-                  "priceAmerican": "105",
-                  "priceFractional": "21/20",
+                  "price": 2.13,
+                  "priceAmerican": "113",
+                  "priceFractional": "113/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11733,22 +11732,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11254": {
-                  "price": 1.84,
-                  "priceAmerican": "-119",
-                  "priceFractional": "21/25",
-                  "limit": 1785,
+                  "price": 1.781,
+                  "priceAmerican": "-128",
+                  "priceFractional": "57/73",
+                  "limit": 1920,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11255": {
-                  "price": 2,
-                  "priceAmerican": "100",
-                  "priceFractional": "1/1",
+                  "price": 2.07,
+                  "priceAmerican": "107",
+                  "priceFractional": "107/100",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11783,22 +11782,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "113128": {
-                  "price": 1.884,
-                  "priceAmerican": "-113",
-                  "priceFractional": "61/69",
-                  "limit": 1696,
+                  "price": 1.819,
+                  "priceAmerican": "-122",
+                  "priceFractional": "77/94",
+                  "limit": 1831,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "113129": {
-                  "price": 1.952,
-                  "priceAmerican": "-105",
-                  "priceFractional": "79/83",
-                  "limit": 1575,
+                  "price": 2.03,
+                  "priceAmerican": "103",
+                  "priceFractional": "103/100",
+                  "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11833,22 +11832,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11256": {
-                  "price": 1.925,
-                  "priceAmerican": "-108",
-                  "priceFractional": "37/40",
-                  "limit": 1621,
+                  "price": 1.862,
+                  "priceAmerican": "-116",
+                  "priceFractional": "25/29",
+                  "limit": 1740,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11257": {
-                  "price": 1.909,
-                  "priceAmerican": "-110",
-                  "priceFractional": "10/11",
-                  "limit": 1650,
+                  "price": 1.98,
+                  "priceAmerican": "-102",
+                  "priceFractional": "49/50",
+                  "limit": 1530,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11883,22 +11882,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11258": {
-                  "price": 2.02,
-                  "priceAmerican": "102",
-                  "priceFractional": "51/50",
-                  "limit": 1500,
+                  "price": 1.952,
+                  "priceAmerican": "-105",
+                  "priceFractional": "79/83",
+                  "limit": 1575,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11259": {
-                  "price": 1.826,
-                  "priceAmerican": "-121",
-                  "priceFractional": "19/23",
-                  "limit": 1815,
+                  "price": 1.884,
+                  "priceAmerican": "-113",
+                  "priceFractional": "61/69",
+                  "limit": 1696,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11933,22 +11932,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "113132": {
-                  "price": 2.07,
-                  "priceAmerican": "107",
-                  "priceFractional": "107/100",
+                  "price": 2,
+                  "priceAmerican": "100",
+                  "priceFractional": "1/1",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "113133": {
-                  "price": 1.781,
-                  "priceAmerican": "-128",
-                  "priceFractional": "57/73",
-                  "limit": 1920,
+                  "price": 1.84,
+                  "priceAmerican": "-119",
+                  "priceFractional": "21/25",
+                  "limit": 1785,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -11983,22 +11982,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11260": {
-                  "price": 2.12,
-                  "priceAmerican": "112",
-                  "priceFractional": "28/25",
+                  "price": 2.04,
+                  "priceAmerican": "104",
+                  "priceFractional": "26/25",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11261": {
-                  "price": 1.751,
-                  "priceAmerican": "-133",
-                  "priceFractional": "3/4",
-                  "limit": 1997,
+                  "price": 1.806,
+                  "priceAmerican": "-124",
+                  "priceFractional": "54/67",
+                  "limit": 1861,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12033,22 +12032,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "113134": {
-                  "price": 2.18,
-                  "priceAmerican": "118",
-                  "priceFractional": "59/50",
+                  "price": 2.1,
+                  "priceAmerican": "110",
+                  "priceFractional": "11/10",
                   "limit": 1500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "113135": {
-                  "price": 1.709,
-                  "priceAmerican": "-141",
-                  "priceFractional": "39/55",
-                  "limit": 2115,
+                  "price": 1.763,
+                  "priceAmerican": "-131",
+                  "priceFractional": "74/97",
+                  "limit": 1965,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12088,8 +12087,8 @@
                   "priceFractional": "79/83",
                   "limit": 3939,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11465": {
                   "price": 1.934,
@@ -12097,8 +12096,8 @@
                   "priceFractional": "85/91",
                   "limit": 4014,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12133,13 +12132,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11452": {
-                  "price": 2.18,
-                  "priceAmerican": "118",
-                  "priceFractional": "59/50",
+                  "price": 2.19,
+                  "priceAmerican": "119",
+                  "priceFractional": "119/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11453": {
                   "price": 1.719,
@@ -12147,8 +12146,8 @@
                   "priceFractional": "64/89",
                   "limit": 5215,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12183,22 +12182,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11460": {
-                  "price": 2.07,
-                  "priceAmerican": "107",
-                  "priceFractional": "107/100",
+                  "price": 2.08,
+                  "priceAmerican": "108",
+                  "priceFractional": "27/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11461": {
-                  "price": 1.8,
-                  "priceAmerican": "-125",
-                  "priceFractional": "4/5",
-                  "limit": 4687,
+                  "price": 1.793,
+                  "priceAmerican": "-126",
+                  "priceFractional": "23/29",
+                  "limit": 4728,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12238,8 +12237,8 @@
                   "priceFractional": "51/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11463": {
                   "price": 1.84,
@@ -12247,8 +12246,8 @@
                   "priceFractional": "21/25",
                   "limit": 4464,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12283,13 +12282,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11466": {
-                  "price": 1.854,
-                  "priceAmerican": "-117",
-                  "priceFractional": "76/89",
-                  "limit": 4391,
+                  "price": 1.862,
+                  "priceAmerican": "-116",
+                  "priceFractional": "25/29",
+                  "limit": 4350,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11467": {
                   "price": 2,
@@ -12297,8 +12296,8 @@
                   "priceFractional": "1/1",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12338,8 +12337,8 @@
                   "priceFractional": "23/29",
                   "limit": 4728,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11469": {
                   "price": 2.08,
@@ -12347,8 +12346,8 @@
                   "priceFractional": "27/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12388,8 +12387,8 @@
                   "priceFractional": "61/83",
                   "limit": 5102,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11471": {
                   "price": 2.16,
@@ -12397,8 +12396,8 @@
                   "priceFractional": "29/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12433,13 +12432,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11472": {
-                  "price": 1.684,
-                  "priceAmerican": "-146",
-                  "priceFractional": "13/19",
-                  "limit": 5482,
+                  "price": 1.689,
+                  "priceAmerican": "-145",
+                  "priceFractional": "31/45",
+                  "limit": 5442,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11473": {
                   "price": 2.24,
@@ -12447,8 +12446,8 @@
                   "priceFractional": "31/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -12483,13 +12482,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1642318235",
               "prices": {
                 "11474": {
-                  "price": 1.636,
-                  "priceAmerican": "-157",
-                  "priceFractional": "7/11",
-                  "limit": 5896,
+                  "price": 1.641,
+                  "priceAmerican": "-156",
+                  "priceFractional": "25/39",
+                  "limit": 5850,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 },
                 "11475": {
                   "price": 2.33,
@@ -12497,8 +12496,8 @@
                   "priceFractional": "133/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T18:18:54.532Z",
-                  "bookmakerChangedAt": "2026-12-23T18:18:54.133Z"
+                  "changedAt": "2026-12-23T18:56:31.024Z",
+                  "bookmakerChangedAt": "2026-12-23T18:56:30.720Z"
                 }
               }
             }
@@ -19279,13 +19278,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "141": {
-                  "price": 1.537,
-                  "priceAmerican": "-186",
-                  "priceFractional": "29/54",
-                  "limit": 27932,
+                  "price": 1.534,
+                  "priceAmerican": "-187",
+                  "priceFractional": "47/88",
+                  "limit": 28089,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "142": {
                   "price": 2.63,
@@ -19293,8 +19292,8 @@
                   "priceFractional": "163/100",
                   "limit": 15000,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19329,22 +19328,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1448": {
-                  "price": 1.925,
-                  "priceAmerican": "-108",
-                  "priceFractional": "37/40",
-                  "limit": 4054,
+                  "price": 1.952,
+                  "priceAmerican": "-105",
+                  "priceFractional": "79/83",
+                  "limit": 3939,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1449": {
-                  "price": 1.943,
-                  "priceAmerican": "-106",
-                  "priceFractional": "33/35",
-                  "limit": 3976,
+                  "price": 1.917,
+                  "priceAmerican": "-109",
+                  "priceFractional": "11/12",
+                  "limit": 4089,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19379,22 +19378,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1440": {
-                  "price": 1.684,
-                  "priceAmerican": "-146",
-                  "priceFractional": "13/19",
-                  "limit": 5482,
+                  "price": 1.704,
+                  "priceAmerican": "-142",
+                  "priceFractional": "69/98",
+                  "limit": 5326,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1441": {
-                  "price": 2.24,
-                  "priceAmerican": "124",
-                  "priceFractional": "31/25",
+                  "price": 2.21,
+                  "priceAmerican": "121",
+                  "priceFractional": "121/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19429,22 +19428,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1442": {
-                  "price": 1.735,
-                  "priceAmerican": "-136",
-                  "priceFractional": "61/83",
-                  "limit": 5102,
+                  "price": 1.757,
+                  "priceAmerican": "-132",
+                  "priceFractional": "53/70",
+                  "limit": 4953,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1443": {
-                  "price": 2.16,
-                  "priceAmerican": "116",
-                  "priceFractional": "29/25",
+                  "price": 2.13,
+                  "priceAmerican": "113",
+                  "priceFractional": "113/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19479,22 +19478,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1444": {
-                  "price": 1.787,
-                  "priceAmerican": "-127",
-                  "priceFractional": "48/61",
-                  "limit": 4764,
+                  "price": 1.806,
+                  "priceAmerican": "-124",
+                  "priceFractional": "54/67",
+                  "limit": 4652,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1445": {
-                  "price": 2.09,
-                  "priceAmerican": "109",
-                  "priceFractional": "109/100",
+                  "price": 2.06,
+                  "priceAmerican": "106",
+                  "priceFractional": "53/50",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19529,22 +19528,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1446": {
-                  "price": 1.847,
-                  "priceAmerican": "-118",
-                  "priceFractional": "72/85",
-                  "limit": 4427,
+                  "price": 1.869,
+                  "priceAmerican": "-115",
+                  "priceFractional": "73/84",
+                  "limit": 4315,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1447": {
-                  "price": 2.01,
-                  "priceAmerican": "101",
-                  "priceFractional": "101/100",
-                  "limit": 3750,
+                  "price": 1.98,
+                  "priceAmerican": "-102",
+                  "priceFractional": "49/50",
+                  "limit": 3826,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19579,22 +19578,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1450": {
-                  "price": 1.99,
-                  "priceAmerican": "-101",
-                  "priceFractional": "99/100",
-                  "limit": 3787,
+                  "price": 2.01,
+                  "priceAmerican": "101",
+                  "priceFractional": "101/100",
+                  "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1451": {
-                  "price": 1.869,
-                  "priceAmerican": "-115",
-                  "priceFractional": "73/84",
-                  "limit": 4315,
+                  "price": 1.847,
+                  "priceAmerican": "-118",
+                  "priceFractional": "72/85",
+                  "limit": 4427,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19629,22 +19628,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1452": {
-                  "price": 2.06,
-                  "priceAmerican": "106",
-                  "priceFractional": "53/50",
+                  "price": 2.09,
+                  "priceAmerican": "109",
+                  "priceFractional": "109/100",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1453": {
-                  "price": 1.806,
-                  "priceAmerican": "-124",
-                  "priceFractional": "54/67",
-                  "limit": 4652,
+                  "price": 1.787,
+                  "priceAmerican": "-127",
+                  "priceFractional": "48/61",
+                  "limit": 4764,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19679,22 +19678,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1454": {
-                  "price": 2.13,
-                  "priceAmerican": "113",
-                  "priceFractional": "113/100",
+                  "price": 2.16,
+                  "priceAmerican": "116",
+                  "priceFractional": "29/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1455": {
-                  "price": 1.751,
-                  "priceAmerican": "-133",
-                  "priceFractional": "3/4",
-                  "limit": 4993,
+                  "price": 1.735,
+                  "priceAmerican": "-136",
+                  "priceFractional": "61/83",
+                  "limit": 5102,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19729,22 +19728,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "1456": {
-                  "price": 2.21,
-                  "priceAmerican": "121",
-                  "priceFractional": "121/100",
+                  "price": 2.24,
+                  "priceAmerican": "124",
+                  "priceFractional": "31/25",
                   "limit": 3750,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "1457": {
-                  "price": 1.704,
-                  "priceAmerican": "-142",
-                  "priceFractional": "69/98",
-                  "limit": 5326,
+                  "price": 1.684,
+                  "priceAmerican": "-146",
+                  "priceFractional": "13/19",
+                  "limit": 5482,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19784,17 +19783,17 @@
                   "priceFractional": "101/100",
                   "limit": 22500,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14273": {
-                  "price": 1.877,
-                  "priceAmerican": "-114",
-                  "priceFractional": "57/65",
-                  "limit": 25655,
+                  "price": 1.884,
+                  "priceAmerican": "-113",
+                  "priceFractional": "61/69",
+                  "limit": 25452,
                   "mainLine": true,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19829,22 +19828,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "14264": {
-                  "price": 2.27,
-                  "priceAmerican": "127",
-                  "priceFractional": "127/100",
+                  "price": 2.26,
+                  "priceAmerican": "126",
+                  "priceFractional": "63/50",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14265": {
-                  "price": 1.675,
-                  "priceAmerican": "-148",
-                  "priceFractional": "27/40",
-                  "limit": 33333,
+                  "price": 1.68,
+                  "priceAmerican": "-147",
+                  "priceFractional": "17/25",
+                  "limit": 33088,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19884,8 +19883,8 @@
                   "priceFractional": "61/50",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14267": {
                   "price": 1.704,
@@ -19893,8 +19892,8 @@
                   "priceFractional": "69/98",
                   "limit": 31960,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19929,22 +19928,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "14268": {
-                  "price": 2.16,
-                  "priceAmerican": "116",
-                  "priceFractional": "29/25",
+                  "price": 2.15,
+                  "priceAmerican": "115",
+                  "priceFractional": "23/20",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14269": {
-                  "price": 1.751,
-                  "priceAmerican": "-133",
-                  "priceFractional": "3/4",
-                  "limit": 29960,
+                  "price": 1.757,
+                  "priceAmerican": "-132",
+                  "priceFractional": "53/70",
+                  "limit": 29722,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -19979,13 +19978,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "14270": {
-                  "price": 2.09,
-                  "priceAmerican": "109",
-                  "priceFractional": "109/100",
+                  "price": 2.08,
+                  "priceAmerican": "108",
+                  "priceFractional": "27/25",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14271": {
                   "price": 1.813,
@@ -19993,8 +19992,8 @@
                   "priceFractional": "74/91",
                   "limit": 27675,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -20029,22 +20028,22 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "14274": {
-                  "price": 1.854,
-                  "priceAmerican": "-117",
-                  "priceFractional": "76/89",
-                  "limit": 26346,
+                  "price": 1.847,
+                  "priceAmerican": "-118",
+                  "priceFractional": "72/85",
+                  "limit": 26564,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14275": {
-                  "price": 2.03,
-                  "priceAmerican": "103",
-                  "priceFractional": "103/100",
+                  "price": 2.04,
+                  "priceAmerican": "104",
+                  "priceFractional": "26/25",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -20084,17 +20083,17 @@
                   "priceFractional": "69/98",
                   "limit": 31960,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14277": {
-                  "price": 2.23,
-                  "priceAmerican": "123",
-                  "priceFractional": "123/100",
+                  "price": 2.24,
+                  "priceAmerican": "124",
+                  "priceFractional": "31/25",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -20134,8 +20133,8 @@
                   "priceFractional": "7/11",
                   "limit": 35377,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14279": {
                   "price": 2.34,
@@ -20143,8 +20142,8 @@
                   "priceFractional": "67/50",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -20179,13 +20178,13 @@
               "fixturePath": "https://www.pinnacle.com/en/e/e/e/1641979941",
               "prices": {
                 "14280": {
-                  "price": 1.613,
-                  "priceAmerican": "-163",
-                  "priceFractional": "19/31",
-                  "limit": 36704,
+                  "price": 1.609,
+                  "priceAmerican": "-164",
+                  "priceFractional": "53/87",
+                  "limit": 36945,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 },
                 "14281": {
                   "price": 2.4,
@@ -20193,8 +20192,8 @@
                   "priceFractional": "7/5",
                   "limit": 22500,
                   "mainLine": false,
-                  "changedAt": "2026-12-23T14:25:01.239Z",
-                  "bookmakerChangedAt": "2026-12-23T14:25:00.930Z"
+                  "changedAt": "2026-12-23T18:53:00.182Z",
+                  "bookmakerChangedAt": "2026-12-23T18:52:59.613Z"
                 }
               }
             }
@@ -54288,9 +54287,9 @@
       "playerName": "Okongwu, Onyeka",
       "side": "over",
       "line": 14.5,
-      "price": 1.877,
-      "priceAmerican": "-114",
-      "priceFractional": "57/65",
+      "price": 1.884,
+      "priceAmerican": "-113",
+      "priceFractional": "61/69",
       "opponentID": "3424",
       "hitRates": {
         "L5": {
@@ -54332,9 +54331,9 @@
       "playerName": "Okongwu, Onyeka",
       "side": "under",
       "line": 14.5,
-      "price": 1.862,
-      "priceAmerican": "-116",
-      "priceFractional": "25/29",
+      "price": 1.854,
+      "priceAmerican": "-117",
+      "priceFractional": "76/89",
       "opponentID": "3424",
       "hitRates": {
         "L5": {
@@ -54816,9 +54815,9 @@
       "playerName": "Okongwu, Onyeka",
       "side": "over",
       "line": 7.5,
-      "price": 1.684,
-      "priceAmerican": "-146",
-      "priceFractional": "13/19",
+      "price": 1.68,
+      "priceAmerican": "-147",
+      "priceFractional": "17/25",
       "opponentID": "3424",
       "hitRates": {
         "L5": {
@@ -54904,9 +54903,9 @@
       "playerName": "Okongwu, Onyeka",
       "side": "under",
       "line": 7.5,
-      "price": 2.1,
-      "priceAmerican": "110",
-      "priceFractional": "11/10",
+      "price": 2.11,
+      "priceAmerican": "111",
+      "priceFractional": "111/100",
       "opponentID": "3424",
       "hitRates": {
         "L5": {
@@ -66344,9 +66343,9 @@
       "playerName": "Wembanyama, Victor",
       "side": "over",
       "line": 12.5,
-      "price": 2.29,
-      "priceAmerican": "129",
-      "priceFractional": "129/100",
+      "price": 2.28,
+      "priceAmerican": "128",
+      "priceFractional": "32/25",
       "opponentID": "3429",
       "hitRates": {
         "L5": {
@@ -66388,9 +66387,9 @@
       "playerName": "Wembanyama, Victor",
       "side": "under",
       "line": 12.5,
-      "price": 1.581,
-      "priceAmerican": "-172",
-      "priceFractional": "43/74",
+      "price": 1.584,
+      "priceAmerican": "-171",
+      "priceFractional": "52/89",
       "opponentID": "3429",
       "hitRates": {
         "L5": {
@@ -72416,9 +72415,9 @@
       "playerName": "Nurkic, Jusuf",
       "side": "over",
       "line": 5.5,
-      "price": 2.02,
-      "priceAmerican": "102",
-      "priceFractional": "51/50",
+      "price": 1.99,
+      "priceAmerican": "-101",
+      "priceFractional": "99/100",
       "opponentID": "3434",
       "hitRates": {
         "L5": {
@@ -72548,9 +72547,9 @@
       "playerName": "Nurkic, Jusuf",
       "side": "under",
       "line": 5.5,
-      "price": 1.74,
-      "priceAmerican": "-135",
-      "priceFractional": "37/50",
+      "price": 1.757,
+      "priceAmerican": "-132",
+      "priceFractional": "53/70",
       "opponentID": "3434",
       "hitRates": {
         "L5": {
@@ -73560,9 +73559,9 @@
       "playerName": "Sengun, Alperen",
       "side": "over",
       "line": 23.5,
-      "price": 2.27,
-      "priceAmerican": "127",
-      "priceFractional": "127/100",
+      "price": 2.26,
+      "priceAmerican": "126",
+      "priceFractional": "63/50",
       "opponentID": "3412",
       "hitRates": {
         "L5": {
@@ -73604,9 +73603,9 @@
       "playerName": "Sengun, Alperen",
       "side": "under",
       "line": 23.5,
-      "price": 1.588,
-      "priceAmerican": "-170",
-      "priceFractional": "10/17",
+      "price": 1.595,
+      "priceAmerican": "-168",
+      "priceFractional": "47/79",
       "opponentID": "3412",
       "hitRates": {
         "L5": {
@@ -73956,9 +73955,9 @@
       "playerName": "Edgecombe, VJ",
       "side": "over",
       "line": 5.5,
-      "price": 1.826,
-      "priceAmerican": "-121",
-      "priceFractional": "19/23",
+      "price": 1.892,
+      "priceAmerican": "-112",
+      "priceFractional": "33/37",
       "opponentID": "3412",
       "hitRates": {
         "L5": {
@@ -74044,9 +74043,9 @@
       "playerName": "Edgecombe, VJ",
       "side": "under",
       "line": 5.5,
-      "price": 1.917,
-      "priceAmerican": "-109",
-      "priceFractional": "11/12",
+      "price": 1.847,
+      "priceAmerican": "-118",
+      "priceFractional": "72/85",
       "opponentID": "3412",
       "hitRates": {
         "L5": {
@@ -75929,6 +75928,94 @@
       "fixtureId": "id1100013273720044",
       "matchup": "Toronto Raptors @ Memphis Grizzlies",
       "bookmaker": "pinnacle",
+      "marketId": "111794",
+      "marketLabel": "Over Under Player 3 Point FG (incl. overtime)",
+      "outcomeLabel": "Over",
+      "playerId": "3081264",
+      "playerName": "Boozer, Cameron",
+      "side": "over",
+      "line": 1.5,
+      "price": 2.27,
+      "priceAmerican": "127",
+      "priceFractional": "127/100",
+      "opponentID": "3433",
+      "hitRates": {
+        "L5": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L10": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L15": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "H2H": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "season": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "fixtureId": "id1100013273720044",
+      "matchup": "Toronto Raptors @ Memphis Grizzlies",
+      "bookmaker": "pinnacle",
+      "marketId": "111794",
+      "marketLabel": "Over Under Player 3 Point FG (incl. overtime)",
+      "outcomeLabel": "Under",
+      "playerId": "3081264",
+      "playerName": "Boozer, Cameron",
+      "side": "under",
+      "line": 1.5,
+      "price": 1.591,
+      "priceAmerican": "-169",
+      "priceFractional": "13/22",
+      "opponentID": "3433",
+      "hitRates": {
+        "L5": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L10": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L15": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "H2H": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "season": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "fixtureId": "id1100013273720044",
+      "matchup": "Toronto Raptors @ Memphis Grizzlies",
+      "bookmaker": "pinnacle",
       "marketId": "111840",
       "marketLabel": "Over Under Player Points + Assists + Rebounds (incl. overtime)",
       "outcomeLabel": "Over",
@@ -75983,6 +76070,94 @@
       "price": 1.769,
       "priceAmerican": "-130",
       "priceFractional": "10/13",
+      "opponentID": "3433",
+      "hitRates": {
+        "L5": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L10": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L15": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "H2H": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "season": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "fixtureId": "id1100013273720044",
+      "matchup": "Toronto Raptors @ Memphis Grizzlies",
+      "bookmaker": "pinnacle",
+      "marketId": "111900",
+      "marketLabel": "Over Under Player Assists (incl. overtime)",
+      "outcomeLabel": "Over",
+      "playerId": "1876310",
+      "playerName": "Spencer, Cam",
+      "side": "over",
+      "line": 6.5,
+      "price": 1.9,
+      "priceAmerican": "-111",
+      "priceFractional": "9/10",
+      "opponentID": "3433",
+      "hitRates": {
+        "L5": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L10": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "L15": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "H2H": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        },
+        "season": {
+          "hits": 0,
+          "total": 0,
+          "pct": null
+        }
+      }
+    },
+    {
+      "sport": "NBA",
+      "fixtureId": "id1100013273720044",
+      "matchup": "Toronto Raptors @ Memphis Grizzlies",
+      "bookmaker": "pinnacle",
+      "marketId": "111900",
+      "marketLabel": "Over Under Player Assists (incl. overtime)",
+      "outcomeLabel": "Under",
+      "playerId": "1876310",
+      "playerName": "Spencer, Cam",
+      "side": "under",
+      "line": 6.5,
+      "price": 1.833,
+      "priceAmerican": "-120",
+      "priceFractional": "5/6",
       "opponentID": "3433",
       "hitRates": {
         "L5": {
@@ -76552,9 +76727,9 @@
       "playerName": "Dosunmu, Ayo",
       "side": "over",
       "line": 18.5,
-      "price": 1.826,
-      "priceAmerican": "-121",
-      "priceFractional": "19/23",
+      "price": 1.787,
+      "priceAmerican": "-127",
+      "priceFractional": "48/61",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -76596,9 +76771,9 @@
       "playerName": "Dosunmu, Ayo",
       "side": "under",
       "line": 18.5,
-      "price": 1.909,
-      "priceAmerican": "-110",
-      "priceFractional": "10/11",
+      "price": 1.961,
+      "priceAmerican": "-104",
+      "priceFractional": "74/77",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -76728,9 +76903,9 @@
       "playerName": "Ball, LaMelo",
       "side": "over",
       "line": 22.5,
-      "price": 1.847,
-      "priceAmerican": "-118",
-      "priceFractional": "72/85",
+      "price": 1.769,
+      "priceAmerican": "-130",
+      "priceFractional": "10/13",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -76772,9 +76947,9 @@
       "playerName": "Ball, LaMelo",
       "side": "under",
       "line": 22.5,
-      "price": 1.892,
-      "priceAmerican": "-112",
-      "priceFractional": "33/37",
+      "price": 1.98,
+      "priceAmerican": "-102",
+      "priceFractional": "49/50",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -78356,9 +78531,9 @@
       "playerName": "Dosunmu, Ayo",
       "side": "over",
       "line": 27.5,
-      "price": 1.99,
-      "priceAmerican": "-101",
-      "priceFractional": "99/100",
+      "price": 1.943,
+      "priceAmerican": "-106",
+      "priceFractional": "33/35",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -78444,9 +78619,9 @@
       "playerName": "Dosunmu, Ayo",
       "side": "under",
       "line": 27.5,
-      "price": 1.763,
-      "priceAmerican": "-131",
-      "priceFractional": "74/97",
+      "price": 1.8,
+      "priceAmerican": "-125",
+      "priceFractional": "4/5",
       "opponentID": "3426",
       "hitRates": {
         "L5": {
@@ -78840,9 +79015,9 @@
       "playerName": "Hartenstein, Isaiah",
       "side": "over",
       "line": 8.5,
-      "price": 1.735,
-      "priceAmerican": "-136",
-      "priceFractional": "61/83",
+      "price": 1.729,
+      "priceAmerican": "-137",
+      "priceFractional": "35/48",
       "opponentID": "3418",
       "hitRates": {
         "L5": {
@@ -80336,9 +80511,9 @@
       "playerName": "Porter Jr., Michael",
       "side": "over",
       "line": 29.5,
-      "price": 1.689,
-      "priceAmerican": "-145",
-      "priceFractional": "31/45",
+      "price": 1.649,
+      "priceAmerican": "-154",
+      "priceFractional": "61/94",
       "opponentID": "3418",
       "hitRates": {
         "L5": {
@@ -80380,9 +80555,9 @@
       "playerName": "Porter Jr., Michael",
       "side": "under",
       "line": 29.5,
-      "price": 2.09,
-      "priceAmerican": "109",
-      "priceFractional": "109/100",
+      "price": 2.16,
+      "priceAmerican": "116",
+      "priceFractional": "29/25",
       "opponentID": "3418",
       "hitRates": {
         "L5": {
@@ -83240,9 +83415,9 @@
       "playerName": "Jones Jr., Derrick",
       "side": "over",
       "line": 7.5,
-      "price": 1.862,
-      "priceAmerican": "-116",
-      "priceFractional": "25/29",
+      "price": 1.854,
+      "priceAmerican": "-117",
+      "priceFractional": "76/89",
       "opponentID": "3417",
       "hitRates": {
         "L5": {
@@ -83328,9 +83503,9 @@
       "playerName": "Jones Jr., Derrick",
       "side": "under",
       "line": 7.5,
-      "price": 1.877,
-      "priceAmerican": "-114",
-      "priceFractional": "57/65",
+      "price": 1.884,
+      "priceAmerican": "-113",
+      "priceFractional": "61/69",
       "opponentID": "3417",
       "hitRates": {
         "L5": {
@@ -86276,9 +86451,9 @@
       "playerName": "Risacher, Zaccharie",
       "side": "under",
       "line": 10.5,
-      "price": 2.19,
-      "priceAmerican": "119",
-      "priceFractional": "119/100",
+      "price": 2.2,
+      "priceAmerican": "120",
+      "priceFractional": "6/5",
       "opponentID": "3411",
       "hitRates": {
         "L5": {
@@ -100752,9 +100927,9 @@
       "playerName": "Burden, Luther",
       "side": "over",
       "line": 52.5,
-      "price": 1.877,
-      "priceAmerican": "-114",
-      "priceFractional": "57/65",
+      "price": 1.819,
+      "priceAmerican": "-122",
+      "priceFractional": "77/94",
       "opponentID": "4420",
       "hitRates": {
         "L5": {
@@ -100796,9 +100971,9 @@
       "playerName": "Burden, Luther",
       "side": "under",
       "line": 52.5,
-      "price": 1.877,
-      "priceAmerican": "-114",
-      "priceFractional": "57/65",
+      "price": 1.917,
+      "priceAmerican": "-109",
+      "priceFractional": "11/12",
       "opponentID": "4420",
       "hitRates": {
         "L5": {
@@ -101324,9 +101499,9 @@
       "playerName": "Nix, Bo",
       "side": "over",
       "line": 0.5,
-      "price": 2.11,
-      "priceAmerican": "111",
-      "priceFractional": "111/100",
+      "price": 1.925,
+      "priceAmerican": "-108",
+      "priceFractional": "37/40",
       "opponentID": "4376",
       "hitRates": {
         "L5": {
@@ -101412,9 +101587,9 @@
       "playerName": "Nix, Bo",
       "side": "under",
       "line": 0.5,
-      "price": 1.704,
-      "priceAmerican": "-142",
-      "priceFractional": "69/98",
+      "price": 1.819,
+      "priceAmerican": "-122",
+      "priceFractional": "77/94",
       "opponentID": "4376",
       "hitRates": {
         "L5": {
@@ -103216,9 +103391,9 @@
       "playerName": "Nix, Bo",
       "side": "over",
       "line": 21.5,
-      "price": 1.847,
-      "priceAmerican": "-118",
-      "priceFractional": "72/85",
+      "price": 1.714,
+      "priceAmerican": "-140",
+      "priceFractional": "5/7",
       "opponentID": "4376",
       "hitRates": {
         "L5": {
@@ -103260,9 +103435,9 @@
       "playerName": "Nix, Bo",
       "side": "under",
       "line": 21.5,
-      "price": 1.877,
-      "priceAmerican": "-114",
-      "priceFractional": "57/65",
+      "price": 2.06,
+      "priceAmerican": "106",
+      "priceFractional": "53/50",
       "opponentID": "4376",
       "hitRates": {
         "L5": {

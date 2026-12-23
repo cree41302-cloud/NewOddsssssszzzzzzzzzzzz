@@ -1,4 +1,4 @@
-const CACHE_NAME = 'edgeboard-free-v5';
+const CACHE_NAME = 'edgeboard-free-v6';
 const APP_SHELL = [
   './',
   './index.html',

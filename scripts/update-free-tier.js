@@ -21,14 +21,14 @@ const GAME_LOGS_PATH = path.join(DATA_DIR, 'game-logs.json');
 const MARKETS_TTL_MS = 90 * 24 * 60 * 60 * 1000; // 90 days (saves 1 req on almost every run)
 const BLOCKED_BOOK_TTL_MS = 30 * 24 * 60 * 60 * 1000; // 30 days (never retry 403 books every run)
 const MAX_OUTPUT_GAMES = 40;
-const MAX_MARKETS_PER_GAME = 12;
+const MAX_MARKETS_PER_GAME = 24;
 const MAX_KNOWN_PER_LEAGUE = 30;
 const SETTLED_BUFFER_MS = 5 * 60 * 60 * 1000; // 5h post-start before probing free /v4/historical-odds
 
 // Mode & credit controls
 const RAW_MODE = String(process.env.UPDATE_MODE || 'ultra_saver').trim().toLowerCase();
 const UPDATE_MODE = ['ultra_saver', 'history_only', 'full_board'].includes(RAW_MODE) ? RAW_MODE : 'ultra_saver';
-const MAX_BOOKS = Math.max(1, Math.min(5, Number(process.env.MAX_BOOKS || 2) || 2));
+const MAX_BOOKS = Math.max(1, Math.min(5, Number(process.env.MAX_BOOKS || 1) || 1));
 const REQUESTED_BOOKS = String(process.env.ODDSPAPI_BOOKS || 'auto')
   .split(',')
   .map((s) => s.trim().toLowerCase())
@@ -55,7 +55,7 @@ const TOURNAMENT_TO_LEAGUE = Object.fromEntries(
   Object.entries(LEAGUE_CONFIG).map(([k, v]) => [String(v.tournamentId), k])
 );
 
-const SELECTED_LEAGUES = (process.env.ODDSPAPI_LEAGUES || 'NBA,NFL')
+const SELECTED_LEAGUES = (process.env.ODDSPAPI_LEAGUES || 'NBA,NFL,MLB')
   .split(',')
   .map((s) => s.trim().toUpperCase())
   .filter((k) => Boolean(LEAGUE_CONFIG[k]));
@@ -429,15 +429,171 @@ function resolveTeamMeta(fx, participantsCache) {
   };
 }
 
-function isMainGameMarket(meta, leagueCfg) {
-  if (!meta || meta.playerProp) return false;
-  if (Number(meta.marketId) === leagueCfg.mlMarketId) return true;
-  if (meta.period && !/full|match|regulation/i.test(String(meta.period))) return false;
-  const txt = `${meta.marketType || ''} ${meta.marketName || ''}`.toLowerCase();
-  if (/moneyline|winner|1x2|spread|handicap|total|over\/under/.test(txt)) {
-    return (meta.outcomes || []).length >= 2 && (meta.outcomes || []).length <= 3;
+function classifyGameMarket(meta, leagueCfg) {
+  if (!meta || meta.playerProp) return null;
+
+  const mid = Number(meta.marketId);
+  const mType = String(meta.marketType || '').toLowerCase();
+  const mName = String(meta.marketName || '').toLowerCase();
+  const period = String(meta.period || '').toLowerCase();
+  const len = (meta.outcomes || []).length;
+
+  // Always allow the verified 2-way full-game moneyline ID (sportId * 10 + 1)
+  if (mid === leagueCfg.mlMarketId) {
+    return { category: 'moneyline', scope: 'ot', isThreeWay: false };
   }
-  return false;
+
+  if (len < 2 || len > 3) return null;
+
+  // Keep only full-game / final-result scopes (reject quarters, halves, periods, innings)
+  if (period && !['result', 'fulltime', 'fulltime+overtime', 'match'].includes(period)) {
+    return null;
+  }
+
+  // Exclude team totals, props, corners, cards, European 3-way handicaps, odd/even, etc.
+  if (/teamtotal|team\s*total|team[12]|corner|booking|card|shot|save|penalt|own[\s-]?goal|substit|spreads-european/.test(mType)) {
+    return null;
+  }
+  const combined = `${mType} ${mName}`;
+  if (/(^|\s)(1st|2nd|3rd|4th|first|second|third|fourth|half|quarter|period|inning|set\s+\d|team\s*total|odd\/?even|odd-even|margin|exact\s*score|double\s*chance|both\s*teams|draw\s*no\s*bet|european|corner|booking|card|player|home\s+total|away\s+total)/.test(combined)) {
+    return null;
+  }
+
+  const scope = (period === 'result' || period === 'fulltime+overtime' || /incl\.?\s*(ot|overtime)|penalties/.test(mName))
+    ? 'ot'
+    : 'reg';
+
+  if (mType === '1x2' || /moneyline|winner|full time result/.test(combined)) {
+    return { category: 'moneyline', scope, isThreeWay: len === 3 };
+  }
+  if (len === 2 && (mType === 'spreads' || /\bspread|\bhandicap|\bah\b/.test(combined))) {
+    return { category: 'spread', scope, isThreeWay: false };
+  }
+  if (len === 2 && (mType === 'totals' || /\btotal|over[\s/-]*under|\bo\/u\b/.test(combined))) {
+    return { category: 'total', scope, isThreeWay: false };
+  }
+  return null;
+}
+
+function formatLineNum(num) {
+  const n = Number(num);
+  if (!Number.isFinite(n)) return '';
+  return Number.isInteger(n) ? String(n) : String(Number(n.toFixed(2)));
+}
+
+function formatSignedNum(num) {
+  const n = Number(num);
+  if (!Number.isFinite(n)) return '';
+  const body = formatLineNum(n);
+  return n > 0 ? `+${body}` : body;
+}
+
+function formatPrettyOutcome(rawName, category, handicap, team) {
+  const name = String(rawName || '').trim();
+  const lower = name.toLowerCase();
+  const h = Number(handicap);
+  const hasLineInName = /[-+]?\d+(\.\d+)?/.test(name.replace(/^[12](?=\s|$|\()/, ''));
+
+  let side = 'other';
+  if (category === 'total') {
+    if (lower.includes('over')) {
+      side = 'over';
+      return {
+        label: !hasLineInName && Number.isFinite(h) && h > 0 ? `Over ${formatLineNum(h)}` : name,
+        side,
+      };
+    }
+    if (lower.includes('under')) {
+      side = 'under';
+      return {
+        label: !hasLineInName && Number.isFinite(h) && h > 0 ? `Under ${formatLineNum(h)}` : name,
+        side,
+      };
+    }
+    return { label: name, side };
+  }
+
+  const isHomeToken = lower === '1' || lower === 'home' || /^1(\s|\(|$)/.test(lower) || lower.startsWith('home ');
+  const isAwayToken = lower === '2' || lower === 'away' || /^2(\s|\(|$)/.test(lower) || lower.startsWith('away ');
+
+  if (category === 'moneyline') {
+    if (isHomeToken) return { label: team.homeName, side: 'home' };
+    if (isAwayToken) return { label: team.awayName, side: 'away' };
+    if (lower === 'x' || lower === 'draw') return { label: 'Draw', side: 'draw' };
+    return { label: name, side };
+  }
+
+  if (category === 'spread') {
+    if (isHomeToken) {
+      side = 'home';
+      const cleaned = name.replace(/^(1|home)\s*/i, '').trim();
+      const suffix = !hasLineInName && Number.isFinite(h)
+        ? ` ${h === 0 ? 'PK' : formatSignedNum(h)}`
+        : (cleaned ? ` ${cleaned}` : '');
+      return { label: `${team.homeName}${suffix}`, side };
+    }
+    if (isAwayToken) {
+      side = 'away';
+      const cleaned = name.replace(/^(2|away)\s*/i, '').trim();
+      const suffix = !hasLineInName && Number.isFinite(h)
+        ? ` ${h === 0 ? 'PK' : formatSignedNum(-h)}`
+        : (cleaned ? ` ${cleaned}` : '');
+      return { label: `${team.awayName}${suffix}`, side };
+    }
+    return { label: name, side };
+  }
+
+  return { label: name, side };
+}
+
+function marketBalanceScore(m) {
+  let best = Infinity;
+  for (const bk of Object.values(m.books || {})) {
+    if (bk.suspended || bk.bookmakerIsActive === false) continue;
+    const vals = Object.values(bk.prices || {})
+      .map((p) => Number(p?.price))
+      .filter((p) => Number.isFinite(p) && p > 1);
+    if (vals.length === 2) {
+      const q1 = 1 / vals[0];
+      const q2 = 1 / vals[1];
+      const sum = q1 + q2;
+      const dist = Math.abs((q1 / sum) - 0.5);
+      if (dist < best) best = dist;
+    }
+  }
+  return best;
+}
+
+function pickCategoryMarkets(list, maxAlt) {
+  if (!list.length) return [];
+
+  // Prefer incl.-OT ('ot') over regulation ('reg') and 2-way over 3-way
+  const hasOT2Way = list.some((m) => m.scope === 'ot' && !m.isThreeWay);
+  let pool = hasOT2Way
+    ? list.filter((m) => m.scope === 'ot' && !m.isThreeWay)
+    : list;
+
+  // Primary line: explicit mainLine === true first, then most books, then closest to 50/50
+  pool.sort((a, b) => {
+    if (a.hasExplicitMain !== b.hasExplicitMain) return b.hasExplicitMain ? 1 : -1;
+    const bc = Object.keys(b.books).length - Object.keys(a.books).length;
+    if (bc !== 0) return bc;
+    return marketBalanceScore(a) - marketBalanceScore(b);
+  });
+
+  const primary = pool[0];
+  primary.isPrimaryLine = true;
+  const center = Number(primary.handicap) || 0;
+
+  if (maxAlt <= 0 || pool.length === 1) return [primary];
+
+  const alts = pool
+    .slice(1)
+    .sort((a, b) => Math.abs((Number(a.handicap) || 0) - center) - Math.abs((Number(b.handicap) || 0) - center))
+    .slice(0, maxAlt)
+    .sort((a, b) => (Number(a.handicap) || 0) - (Number(b.handicap) || 0));
+
+  return [primary, ...alts];
 }
 
 function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog, participantsCache) {
@@ -452,17 +608,19 @@ function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog,
       if (marketObj?.marketActive === false) continue;
       const meta = marketCatalog[String(marketId)] || {
         marketId: Number(marketId),
-        marketName: `Market ${marketId}`,
+        marketName: Number(marketId) === leagueCfg.mlMarketId ? 'Moneyline' : `Market ${marketId}`,
         playerProp: false,
         handicap: 0,
-        period: 'fulltime',
-        marketType: '',
+        period: Number(marketId) === leagueCfg.mlMarketId ? 'result' : 'fulltime',
+        marketType: Number(marketId) === leagueCfg.mlMarketId ? '1x2' : '',
         outcomes: Object.keys(marketObj?.outcomes || {}).map((oid) => ({ outcomeId: oid, outcomeName: oid })),
       };
 
+      const cls = classifyGameMarket(meta, leagueCfg);
       const outcomesObj = marketObj?.outcomes || {};
       const gamePrices = {};
       let hasGameMain = false;
+      let marketExplicitMain = false;
 
       for (const [outcomeId, oObj] of Object.entries(outcomesObj)) {
         const players = oObj?.players || {};
@@ -472,13 +630,15 @@ function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog,
           if (!Number.isFinite(price) || price <= 1) continue;
 
           if (playerId === '0') {
-            if (isMainGameMarket(meta, leagueCfg)) {
+            if (cls) {
+              const isMain = pData.mainLine === true;
+              if (isMain) marketExplicitMain = true;
               gamePrices[String(outcomeId)] = {
                 price,
                 priceAmerican: pData.priceAmerican || null,
                 priceFractional: pData.priceFractional || null,
                 limit: pData.limit ?? null,
-                mainLine: pData.mainLine !== false,
+                mainLine: isMain,
                 changedAt: pData.changedAt || null,
                 bookmakerChangedAt: pData.bookmakerChangedAt || null,
               };
@@ -512,31 +672,32 @@ function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog,
         }
       }
 
-      if (hasGameMain) {
-        const isML = Number(marketId) === leagueCfg.mlMarketId;
-        const anyMain = Object.values(gamePrices).some((gp) => gp.mainLine);
+      if (hasGameMain && cls) {
         if (!marketsById[String(marketId)]) {
-          const prettyOutcomes = (meta.outcomes || []).map((o) => ({
-            outcomeId: o.outcomeId,
-            outcomeName:
-              isML && String(o.outcomeName) === '1'
-                ? team.homeName
-                : isML && String(o.outcomeName) === '2'
-                ? team.awayName
-                : o.outcomeName,
-          }));
+          const prettyOutcomes = (meta.outcomes || []).map((o) => {
+            const fmt = formatPrettyOutcome(o.outcomeName, cls.category, meta.handicap, team);
+            return {
+              outcomeId: o.outcomeId,
+              outcomeName: fmt.label,
+              side: fmt.side,
+            };
+          });
           marketsById[String(marketId)] = {
             marketId: String(marketId),
             marketName: meta.marketName,
             marketType: meta.marketType,
+            category: cls.category,
+            scope: cls.scope,
+            isThreeWay: cls.isThreeWay,
             period: meta.period,
             handicap: meta.handicap,
             outcomes: prettyOutcomes,
-            hasMainLine: anyMain,
+            hasExplicitMain: marketExplicitMain,
+            isPrimaryLine: false,
             books: {},
           };
-        } else if (anyMain) {
-          marketsById[String(marketId)].hasMainLine = true;
+        } else if (marketExplicitMain) {
+          marketsById[String(marketId)].hasExplicitMain = true;
         }
         marketsById[String(marketId)].books[bookSlug] = {
           bookmakerIsActive: bkData.bookmakerIsActive !== false,
@@ -548,19 +709,14 @@ function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog,
     }
   }
 
-  // Keep JSON compact: Moneyline first, then markets with most books + mainLine flag
-  const rankedMarkets = Object.values(marketsById)
-    .sort((a, b) => {
-      const aML = Number(a.marketId) === leagueCfg.mlMarketId ? 1 : 0;
-      const bML = Number(b.marketId) === leagueCfg.mlMarketId ? 1 : 0;
-      if (aML !== bML) return bML - aML;
-      const bc = Object.keys(b.books).length - Object.keys(a.books).length;
-      if (bc !== 0) return bc;
-      if (a.hasMainLine !== b.hasMainLine) return b.hasMainLine ? 1 : -1;
-      return 0;
-    })
+  const all = Object.values(marketsById);
+  const ml = pickCategoryMarkets(all.filter((m) => m.category === 'moneyline'), 0);
+  const totals = pickCategoryMarkets(all.filter((m) => m.category === 'total'), 8);
+  const spreads = pickCategoryMarkets(all.filter((m) => m.category === 'spread'), 8);
+
+  const rankedMarkets = [...ml, ...totals, ...spreads]
     .slice(0, MAX_MARKETS_PER_GAME)
-    .map(({ hasMainLine, ...rest }) => rest);
+    .map(({ hasExplicitMain, ...rest }) => rest);
 
   return {
     game: {
@@ -577,7 +733,6 @@ function parseFixtureOdds(fxMeta, oddsData, leagueKey, leagueCfg, marketCatalog,
     props,
   };
 }
-
 function calculateHitRates(gameLogs, line, side, opponentID) {
   const empty = { hits: 0, total: 0, pct: null };
   if (typeof line !== 'number' || Number.isNaN(line) || side === 'other') {

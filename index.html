@@ -16,14 +16,17 @@
       <div class="logo" aria-hidden="true">E</div>
       <div>
         <h1>Edgeboard</h1>
-        <p class="subtitle">OddsPapi Ultra-Saver · Whole-League Sync (~2 req/run) &amp; Free CLV</p>
+        <p class="subtitle">OddsPapi Ultra-Saver · 1 Req/Run Probabilities (Win · O/U · Spread) & Free CLV</p>
       </div>
     </div>
     <div class="header-actions">
       <div class="odds-toggle" role="group" aria-label="Odds format">
-        <button type="button" class="toggle-btn active" data-format="american">US</button>
-        <button type="button" class="toggle-btn" data-format="decimal">DEC</button>
-        <button type="button" class="toggle-btn" data-format="fractional">FRAC</button>
+       <button type="button" class="tab-btn active" data-tab="probs" role="tab" aria-selected="true">
+  Probabilities <span id="cnt-probs" class="tab-count">0</span>
+</button>
+<button type="button" class="tab-btn" data-tab="odds" role="tab" aria-selected="false">
+  Odds Comparison <span id="cnt-odds" class="tab-count">0</span>
+</button>
       </div>
       <span id="status-badge" class="status-badge status-warn">Loading...</span>
       <button id="refresh-btn" class="btn" type="button">Refresh</button>
@@ -96,6 +99,10 @@
         <option value="other">Other</option>
       </select>
       <select id="sharp-book-select" aria-label="Sharp reference bookmaker">
+        <select id="devig-select" aria-label="No-vig probability method" title="Power corrects favorite-longshot bias on lopsided markets">
+  <option value="power">De-Vig: Power</option>
+  <option value="proportional">De-Vig: Proportional</option>
+</select>
         <option value="auto">Sharp Ref: Auto</option>
       </select>
       <label class="checkbox-pill" title="Hide entries where bookmakerIsActive is false">
@@ -110,6 +117,14 @@
     </div>
 
     <!-- TAB 1: Odds Comparison -->
+    <!-- TAB 0: Win / Totals / Spread Probabilities -->
+<section id="panel-probs" class="panel" role="tabpanel">
+  <div id="probs-note" class="info-box hidden"></div>
+  <div id="probs-list" class="games-stack"></div>
+</section>
+
+<!-- TAB 1: Odds Comparison -->
+<section id="panel-odds" class="panel hidden" role="tabpanel">
     <section id="panel-odds" class="panel" role="tabpanel">
       <div id="odds-list" class="games-stack"></div>
     </section>
